@@ -77,7 +77,7 @@ $k-map: (
 }
 ```
 
-- Names are prefixed with `k-`).
+- Names are prefixed with `k-`.
 - Names are written in UpperCamelCase (to match with the block class name).
 
 #### With properties output
