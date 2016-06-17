@@ -1,8 +1,20 @@
 # Naming conventions
 
+## Table of contents
+
+1. [CSS](#css)
+  * [Classes](#classes)
+2. [Sass](#sass)
+  * [Files](#files)
+  * [Variables and map keys](#variables-and-map-keys)
+  * [Sass functions](#sass-functions)
+  * [Sass mixins](#sass-mixins)
+    * [With selector output](#with-selector-output)
+    * [With properties output](#with-properties-output)
+
 ## CSS
 
-### Class names
+### Classes
 `kitten` uses the BEM methodology the structure and name the CSS. We chose a custom naming scheme based on [Harry Roberts](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)'s reflexions and our own needs:
 
 ```css
@@ -18,7 +30,7 @@ k-BlockName__elementName--modifier
 
 ## Sass
 
-### File names
+### Files
 
 ```
 _vertical-rhythm.scss
@@ -28,7 +40,7 @@ _vertical-rhythm.scss
 - Names are written in lower case.
 - Words within the names are separated by a hyphen (-).
 
-### Variable and map keys names
+### Variables and map keys
 
 ```sass
 $k-variable: value;
@@ -38,11 +50,11 @@ $k-map: (
 );
 ```
 
-- Names are prefixed with `k-` (as they are Sass partials).
+- Names are prefixed with `k-`.
 - Names are written in lower case.
 - Words within the names are separated by a hyphen (-).
 
-### Sass function names
+### Sass functions
 
 ```sass
 @function k-my-function {
@@ -50,12 +62,12 @@ $k-map: (
 }
 ```
 
-- Names are prefixed with `k-` (as they are Sass partials).
+- Names are prefixed with `k-`.
 - Names are written in lower case.
 - Words within the names are separated by a hyphen (-).
 
 
-### Sass mixin names
+### Sass mixins
 
 #### With selector output
 
@@ -65,7 +77,7 @@ $k-map: (
 }
 ```
 
-- Names are prefixed with `k-` (as they are Sass partials).
+- Names are prefixed with `k-`).
 - Names are written in UpperCamelCase (to match with the block class name).
 
 #### With properties output
@@ -75,3 +87,6 @@ $k-map: (
   // A mixin that produces some music.
 }
 ```
+
+- Names are prefixed with `k-`.
+- Names are written in lowerCamelCase.
