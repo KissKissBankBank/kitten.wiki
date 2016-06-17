@@ -1,5 +1,15 @@
 # CSS writing
 
+## Table of contents
+
+1. [Component structure](#components-structure)
+2. [BEM methodology](#bem-methodology)
+3. [Composition strategies](#composition-strategies)
+  * [Variations](#variations)
+  * [BEM mixes](#bem-mixes)
+  * [Mixins](#mixins)
+  * [Utilities / helpers](#utilities--helpers)
+
 ## Components structure
 
 We chose to structure our CSS in components. This architecture enables to: 
