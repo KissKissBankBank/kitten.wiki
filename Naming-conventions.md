@@ -38,7 +38,7 @@ _vertical-rhythm.scss
 
 - Names are prefixed with `_` (as they are Sass partials).
 - Names are written in lower case.
-- Words within the names are separated by a hyphen (-).
+- Words within the names are separated by a hyphen (`-`).
 
 ### Variables and map keys
 
@@ -52,7 +52,7 @@ $k-map: (
 
 - Names are prefixed with `k-`.
 - Names are written in lower case.
-- Words within the names are separated by a hyphen (-).
+- Words within the names are separated by a hyphen (`-`).
 
 ### Sass functions
 
@@ -64,7 +64,7 @@ $k-map: (
 
 - Names are prefixed with `k-`.
 - Names are written in lower case.
-- Words within the names are separated by a hyphen (-).
+- Words within the names are separated by a hyphen (`-`).
 
 
 ### Sass mixins
@@ -83,7 +83,7 @@ $k-map: (
 #### With properties output
 
 ```sass
-@mixin k-blockLayout {
+@mixin k-blockNameHelperMixin {
   // A mixin that produces some music.
 }
 ```
