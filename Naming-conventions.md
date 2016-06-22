@@ -57,15 +57,24 @@ $k-map: (
 ### Sass functions
 
 ```sass
-@function k-my-function {
+@function k-namespace-my-function {
   // Fantastic code.
 }
 ```
 
 - Names are prefixed with `k-`.
+- Names include the function namespace, which matches the directory where the function is.
 - Names are written in lower case.
 - Words within the names are separated by a hyphen (`-`).
 
+Example : 
+```sass
+// kitten/helpers/typography/_typeface-for.scss
+
+@function k-typography-typeface-for {
+  // the function body
+}
+```
 
 ### Sass mixins
 
