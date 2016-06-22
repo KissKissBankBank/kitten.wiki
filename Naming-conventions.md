@@ -81,14 +81,23 @@ Example :
 #### With selector output
 
 ```sass
-@mixin k-BlockName {
+@mixin k-namespaceBlockName {
   // A mixin that lets off a firework.
 }
 ```
 
 - Names are prefixed with `k-`.
+- Names include the mixin namespace, which matches the directory where the mixin is.
 - Names are written in UpperCamelCase (to match with the block class name).
 
+Example : 
+```sass
+// kitten/atoms/typography/_scale.scss
+
+@mixin k-TypographyScale {
+  // the mixin body
+}
+```
 #### With properties output
 
 ```sass
@@ -98,4 +107,14 @@ Example :
 ```
 
 - Names are prefixed with `k-`.
+- Names include the mixin namespace, which matches the directory where the mixin is.
 - Names are written in lowerCamelCase.
+
+Example : 
+```sass
+// kitten/helpers/typography/_font-size.scss
+
+@mixin k-typographyFontSize {
+  // the mixin body
+}
+```
