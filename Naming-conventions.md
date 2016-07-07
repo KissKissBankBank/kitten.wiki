@@ -81,13 +81,13 @@ Example :
 #### With selector output
 
 ```sass
-@mixin k-namespaceBlockName {
+@mixin k-NamespaceBlockName {
   // A mixin that lets off a firework.
 }
 ```
 
 - Names are prefixed with `k-`.
-- Names include the mixin namespace, which matches the directory where the mixin is.
+- Names include the mixin namespace, which matches the directory where the mixin is in.
 - Names are written in UpperCamelCase (to match with the block class name).
 
 Example : 
@@ -101,7 +101,7 @@ Example :
 #### With properties output
 
 ```sass
-@mixin k-blockNameHelperMixin {
+@mixin k-namespaceBlockNameHelperMixin {
   // A mixin that produces some music.
 }
 ```
