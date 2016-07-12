@@ -8,7 +8,7 @@
   * [Variations](#variations)
   * [BEM mixes](#bem-mixes)
   * [Mixins](#mixins)
-  * [Utilities / helpers](#utilities--helpers)
+  * [Utility helpers](#utility-helpers)
 
 ## Components structure
 
@@ -131,9 +131,9 @@ Pros:
 
 Learn more on [mixins naming convention](Naming-conventions#sass-mixins).
 
-### Utilities / helpers
+### Utility helpers
 
-We use utility classes on a pontual and specific style.
+We use utility classes on a ponctual and specific style.
 
 ```html
 <header class="k-Header">
@@ -161,3 +161,82 @@ Pros:
 **Use: ponctual and temporary styles.**
 
 Learn more on [utilities naming conventions](Naming-conventions#utility-classes).
+
+### Component's state helpers
+
+Based on : https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md#is-stateOfComponent.
+
+We use component's state classes to reflect changes on a component. It is mainly dedicated to JavaScript use. State classes should never be used alone: they are tied to a component. 
+
+These classes are meant to describe a behaviour and not an object. So:
+- Same state class name can be used on different components.
+- Every component have to define its own state classes.
+- A state class cannot be styled directly.
+- A state class is an adjoining class.
+
+```html
+<nav class="k-Dropdown is-expanded">
+  <ul>
+   <li>item 1</li>
+   <li>item 1</li>
+  </ul>
+</nav>
+```
+
+```scss
+.k-Dropdown {
+  /* some styles */
+}
+
+// This is bad, THE DARK SIDE :(
+.is-expanded {
+  /* some styles */
+}
+
+// This is far more better and predictable :)
+.k-Dropdown.is-expanded {
+  /* some styles */
+}
+```
+
+As you can see, we could have several `is-opened` state class on different components, but, as we scoped the state class, the style is still predictible.
+
+```html
+<article class="k-Post is-expanded"></article>
+<ul class="k-Prices is-expanded"></ul>
+```
+
+```scss
+.k-Post {
+  /* some styles */
+
+  display: none;
+}
+
+.k-Post.is-expanded {
+  display: block;
+}
+
+.k-Prices {
+  /* some styles */
+
+  justify-content: center;
+}
+
+k-Prices.is-expanded {
+  /* some styles */
+
+  justify-content: space-around;
+}
+```
+
+Cons: 
+- We can override easily a state class if we don't follow the rules defined above.
+
+Pros:
+- Component's state class names are really explicite. They can be tied to the component behaviour, so it is very useful in JavaScript.
+
+**Use: only on styles that are depending on a state/behaviour.**
+
+Learn more on [component's state naming](Naming-conventions#components-state-classes)
+
