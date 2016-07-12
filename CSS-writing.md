@@ -41,17 +41,17 @@ To maintain predictability and portability in our CSS, we have to follow some ru
 We use a variation when styles don't rely on the component context and are tied to the component directly.
 
 ```html
-<header class="header">
-  <button class="button button--blue">My button</button>
+<header class="k-Header">
+  <button class="k-Button k-Button--blue">My button</button>
 </header>
 ```
 ```css
-.button {
+.k-Button {
   /* some styles */
   background-color: white;
 }
 
-.button--blue {
+.k-Button--blue {
   background-color: blue;
 }
 ```
@@ -69,17 +69,17 @@ Pros:
 We use [BEM Mixes](https://en.bem.info/forum/4/) when styles rely on the component context and are tied to the component parent.
 
 ```html
-<header class="header">
-  <button class="button header__item">My button</button>
+<header class="k-Header">
+  <button class="k-Button k-Header__item">My button</button>
 </header>
 ```
 ```css
-.button {
+.Button {
   /* some styles */
   float: none;
 }
 
-.header .header__item {
+.k-Header .k-Header__item {
   float: left;
 }
 ```
@@ -97,25 +97,25 @@ Pros:
 We use mixins when the component styles are complex. 
 
 ```html
-<header class="header">
-  <button class="header__button">My button</button>
+<header class="k-Header">
+  <button class="k-Header__button">My button</button>
 </header>
 ```
 ```scss
 $start: left; // Define the css direction
 
-@mixin button-base {
+@mixin k-buttonBase {
   /* some styles */
 }
 
-@mixin button--pull-start {
-  @include button-base;
+@mixin k-buttonPullStart {
+  @include k-buttonBase;
 
   float: $start;
 }
 
-.header__button {
-  @include @button--pull-start;
+.k-Header__button {
+  @include k-buttonPullStart;
 
   /* some other styles */
 }
@@ -134,19 +134,19 @@ Pros:
 We use utility classes on a pontual and specific style.
 
 ```html
-<header class="header">
-  <button class="button pull-start">My button</button>
+<header class="k-Header">
+  <button class="k-Button k-u-pullStart">My button</button>
 </header>
 ```
 
 ```css
-.button {
+.k-Button {
   /* some styles */
 
   float: none;
 }
 
-.pull-start {
+.k-u-pullStart {
   float: left !important;
 }
 ```
