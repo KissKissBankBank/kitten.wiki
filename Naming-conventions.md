@@ -47,7 +47,7 @@ k-u-pullStart
 
 Based on: https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md.
 
-Component's state classes reflect state changes on a component. Learn more about how to use component's state classes.
+Component's state classes reflect state changes on a component. Learn more about [how to use component's state classes](CSS-writing#components-state-helpers).
 
 ```css
 is-widelyOpened
