@@ -159,3 +159,5 @@ Pros:
 - the behaviour is predictible if the utility class is immutable (with the use of !important).
 
 **Use: ponctual and temporary styles.**
+
+Learn more on [utilities naming conventions](Naming-conventions#utility-classes).
