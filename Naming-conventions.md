@@ -3,7 +3,9 @@
 ## Table of contents
 
 1. [CSS](#css)
-  * [Classes](#classes)
+  * [Component classes](#component-classes)
+  * [Utility classes](#utility-classes)
+  * [Component's state classes](#component-s-state-classes)
 2. [Sass](#sass)
   * [Files](#files)
   * [Variables and map keys](#variables-and-map-keys)
@@ -14,7 +16,7 @@
 
 ## CSS
 
-### Classes
+### Component classes
 `kitten` uses the BEM methodology the structure and name the CSS. We chose a custom naming scheme based on [Harry Roberts](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)'s reflexions and our own needs:
 
 ```css
@@ -27,6 +29,32 @@ k-BlockName__elementName--modifier
 - Element and modifier names are written in lowerCamelCase.
 - An element name is separated from a block name by a double underscore (`__`).
 - Modifiers are delimited by double hyphens (`--`).
+
+### Utility classes
+
+Based on: https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md.
+
+Utility classes can be used to create simple structure or temporary pages. Learn more about [how to use utility classes](https://github.com/KissKissBankBank/kitten/wiki/CSS-writing#utilities--helpers).
+
+```css
+k-u-pullStart
+```
+
+- Names are prefixed with `k-u`.
+- Names are written in lowerCamelCase.
+
+### Component's state classes
+
+Based on: https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md.
+
+Component's state classes reflect state changes on a component. Learn more about how to use component's state classes.
+
+```css
+is-widelyOpened
+```
+
+- Names are prefixed with `is-`.
+- Names are written in lowerCamelCase.
 
 ## Sass
 
