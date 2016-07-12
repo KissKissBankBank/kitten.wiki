@@ -129,6 +129,8 @@ Pros:
 
 **Use: big components that group theme and layout styles.**
 
+Learn more on [mixins naming convention](Naming-conventions#sass-mixins).
+
 ### Utilities / helpers
 
 We use utility classes on a pontual and specific style.
