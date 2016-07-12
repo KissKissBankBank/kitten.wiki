@@ -9,6 +9,7 @@
   * [BEM mixes](#bem-mixes)
   * [Mixins](#mixins)
   * [Utility helpers](#utility-helpers)
+  * [Component's state helpers](#components-state-helpers)
 
 ## Components structure
 
