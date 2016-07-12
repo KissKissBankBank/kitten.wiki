@@ -5,7 +5,7 @@
 1. [CSS](#css)
   * [Component classes](#component-classes)
   * [Utility classes](#utility-classes)
-  * [Component's state classes](#component-s-state-classes)
+  * [Component's state classes](#components-state-classes)
 2. [Sass](#sass)
   * [Files](#files)
   * [Variables and map keys](#variables-and-map-keys)
