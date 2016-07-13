@@ -224,7 +224,7 @@ As you can see, we could have several `is-opened` state class on different compo
   justify-content: center;
 }
 
-k-Prices.is-expanded {
+.k-Prices.is-expanded {
   /* some styles */
 
   justify-content: space-around;
