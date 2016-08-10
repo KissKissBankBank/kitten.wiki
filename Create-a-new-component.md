@@ -22,7 +22,11 @@ In kitten:
         …
         @import "{type}/{group}/{the-name}";
 
-- create `app/views/kitten/{type}/{group}/{the-name}.html.erb`
+- create `app/views/kitten/groups/{type}/_{group}.html.erb`
+
+        <% render_component '{type}/{groupe}/{component}', title: '…', description: '…' %>
+
+- create `app/views/kitten/{type}/{group}/_{the-name}.html.erb`
 
         <% example … %>
 
