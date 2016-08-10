@@ -2,3 +2,4 @@
 Here are some documentation sheets for our project:
 - [[Contribution guidelines]]
 - [[Styleguide]]
+- [[Create a new component]]
