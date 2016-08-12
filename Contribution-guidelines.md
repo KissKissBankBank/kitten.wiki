@@ -4,3 +4,4 @@ As `kitten` is a library intended to be used on several platforms and by many pe
 
 - [[CSS writing]]
 - [[Naming conventions]]
+- [[Create a new component]]
