@@ -6,6 +6,7 @@
   * [Component classes](#component-classes)
   * [Utility classes](#utility-classes)
   * [Component's state classes](#components-state-classes)
+  * [Order's styles](#orders-styles)
 2. [Sass](#sass)
   * [Files](#files)
   * [Variables and map keys](#variables-and-map-keys)
@@ -55,6 +56,36 @@ is-widelyOpened
 
 - Names are prefixed with `is-`.
 - Names are written in lowerCamelCase.
+
+### Order's styles
+
+```scss
+.foobar {
+
+  // Position
+  display: …;
+  top/right/bottom/left: …;
+  z-index: …;
+
+  // Boxing
+  width/min-width: …;
+  height/min-height: …;
+  margin: …;
+  padding: …;
+
+  // 
+  outline: …;
+  border: …;
+  background: …;
+
+  // Typography
+  font: …;
+  line-height: …; 
+  color: …;
+  text-align: …; 
+  text-transform: …;
+}
+```
 
 ## Sass
 
