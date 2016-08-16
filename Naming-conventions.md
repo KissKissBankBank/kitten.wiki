@@ -69,6 +69,7 @@ is-widelyOpened
   …
 
   // Boxing
+  box-sizing: …;
   width/min-width: …;
   height/min-height: …;
   margin: …;
@@ -79,6 +80,7 @@ is-widelyOpened
   outline: …;
   border: …;
   background: …;
+  cursor: …;
   …
 
   // Typography
