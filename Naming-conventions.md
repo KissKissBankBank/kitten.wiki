@@ -64,23 +64,27 @@ is-widelyOpened
 
   // Position
   display: …;
-  top/right/bottom/left: …;
+  top: …;
+  right: …;
+  bottom: …;
+  left: …;
   z-index: …;
   …
 
   // Boxing
   box-sizing: …;
-  width/min-width: …;
-  height/min-height: …;
+  width: …;
+  height: …;
+  min-width: …;
+  min-height: …;
   margin: …;
   padding: …;
   …
 
-  // 
+  // Painting
   outline: …;
   border: …;
   background: …;
-  cursor: …;
   …
 
   // Typography
@@ -90,6 +94,9 @@ is-widelyOpened
   text-align: …; 
   text-transform: …;
   …
+
+  // Other
+  cursor: …;
 }
 ```
 
