@@ -66,17 +66,20 @@ is-widelyOpened
   display: …;
   top/right/bottom/left: …;
   z-index: …;
+  …
 
   // Boxing
   width/min-width: …;
   height/min-height: …;
   margin: …;
   padding: …;
+  …
 
   // 
   outline: …;
   border: …;
   background: …;
+  …
 
   // Typography
   font: …;
@@ -84,6 +87,7 @@ is-widelyOpened
   color: …;
   text-align: …; 
   text-transform: …;
+  …
 }
 ```
 
