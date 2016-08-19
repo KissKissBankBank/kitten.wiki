@@ -4,7 +4,7 @@
 - [Configuration](#configuration)
   - [Sass setup](#sass-setup)
   - [Separate css file](#separate-css-file)
-  - [Image paths for url()](image)
+  - [Image paths for url()](#image-paths-for-url)
 
 ## Introduction
 
