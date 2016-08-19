@@ -1,5 +1,11 @@
 # Webpack configuration
 
+- [Introduction](#introduction)
+- [Configuration](#configuration)
+  - [Sass](#sass)
+     - [Setup](#setup)
+     - [Separate css file](#separate-css-file)
+
 ## Introduction
 
 Originally, `kitten` was created as a ruby gem and intended to be used in a Rails application. All assets were managed by [Sprockets](https://….com/rails/sprockets). The more we worked on it, the more we realized we needed an separate stack to manage all our front assets. 
@@ -10,14 +16,12 @@ We finally decided to use [webpack](https://webpack.github.io/) to manage all ou
 
 ## Configuration
 
-Install webpack:
+**Install webpack**:
 ```
 $ npm install webpack --save-dev
 ```
 
-### Sass
-
-#### Setup
+### Sass setup
 
 You have to use the styling loader [sass-loader](https://github.com/jtangelder/sass-loader) to preprocess `kitten` scss files.
 
@@ -66,10 +70,11 @@ var config = {
 module.exports = config;
 ```
 
-#### Separate css file
+### Separate css file
 
 If you want to create a separate css file instead of just requiring your styles in your js files, you can use the [Extract text plugin](https://github.com/webpack/extract-text-webpack-plugin):
 
+Install the plugin:
 ```
 npm install extract-text-webpack-plugin --save-dev
 ```
@@ -103,5 +108,62 @@ var config = {
   sassLoader: {
     includePaths: sassLoadPaths,
   }
+};
+```
+
+### Image paths
+
+As `scss` files are preprocessed by [sass-loader](https://github.com/jtangelder/sass-loader), all image paths in `kitten` are prepended by a `~` to tell webpack to use its resolving paths to find the assets. 
+
+When webpack reads `url('~icons/my-icon.svg')` in a `scss` file:
+- It interprets it as `require('icons/my-icon.svg')`.
+- It will use the `resolve` option in your webpack configuration to find the asset.
+
+You can read more about that on [sass-loader documentation](https://github.com/jtangelder/sass-loader#imports).
+
+So, in order to compile `kitten` scss files correctly, you have to:
+- add kitten assets paths in the `resolve` option;
+- use an appropriate loader to read the asset.
+
+_We are going to focus our example with [file-loader](https://github.com/webpack/file-loader). However, depending on how you want to manage the performance, you can also use [url-loader](https://github.com/webpack/url-loader) for small assets._
+
+Install the loader:
+```
+npm install file-loader --save-dev
+```
+
+Update your webpack configuration:
+```js
+// webpack.config.js
+
+var path = require('path');
+
+// Require kitten module
+var kitten = require('kitten');
+
+// Your app modules folder path
+var modulesPath = path.join(__dirname, 'path_to_your_modules');
+
+// Webpack resolving paths (including your app modules folder and kitten folders)
+var resolvingPaths = kitten.loadPaths.concat(myModulesPath);
+
+var config = {
+  // your configuration
+  …,
+
+  // This line tells webpack which folders to parse to resolve modules paths
+  resolve: {
+    root: resolvingPaths,
+  },
+
+  // File loader configuration
+   module: {
+     loaders: [
+       // other loaders
+       …,
+
+       { test: /\.(svg|png|jpe?g)$/, loaders: ['file?name=images/[name]-[hash].[ext]'] },
+     ],
+  },
 };
 ```
