@@ -172,7 +172,7 @@ var config = {
 
 By default, all the images that matches the regular expression will be created in your in your `publicPath` folder and named by their hashes. 
 
-For instance:
+Example:
 - your public path is `public/assets`;
 - `my-icon.svg` will be written as `public/assets/f8bc006cd590a4ed339aecd937665bc8.svg`.
 
