@@ -2,9 +2,9 @@
 
 - [Introduction](#introduction)
 - [Configuration](#configuration)
-  - [Sass](#sass)
-     - [Setup](#setup)
-     - [Separate css file](#separate-css-file)
+  - [Sass setup](#sass-setup)
+  - [Separate css file](#separate-css-file)
+  - [Image paths for url()](image)
 
 ## Introduction
 
@@ -111,7 +111,7 @@ var config = {
 };
 ```
 
-### Image paths
+### Image paths for url()
 
 As `scss` files are preprocessed by [sass-loader](https://github.com/jtangelder/sass-loader), all image paths in `kitten` are prepended by a `~` to tell webpack to use its resolving paths to find the assets. 
 
