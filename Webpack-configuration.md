@@ -19,17 +19,17 @@ $ npm install webpack --save-dev
 
 #### Setup
 
-You have to use the styling loader [sass-loader](https://github.com/jtangelder/sass-loader) to preprocess `kitten` scss files:
-
+You have to use the styling loader [sass-loader](https://github.com/jtangelder/sass-loader) to preprocess `kitten` scss files.
 
 Install the loader and its dependencies:
 ```
 npm install sass-loader node-sass webpack --save-dev
 ```
 
-
-Add `kitten` assets paths to the `includePaths` to enable [node-sass](https://github.com/sass/node-sass) to resolve `@import` correctly:
+Add `kitten` assets paths to the `includePaths` to enable [node-sass](https://github.com/sass/node-sass) to resolve `@import` correctly in your webpack configuration:
 ```js
+// webpack.config.js
+
 var path = require('path');
 
 // Require kitten module
@@ -76,6 +76,8 @@ npm install extract-text-webpack-plugin --save-dev
 
 Update your webpack configuration:
 ```js
+// webpack.config.js
+
 var ExtractTextPlugin = require('extract-text-webpack-plugin');
 var outputCssFilename = 'style.css';
 
