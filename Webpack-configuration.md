@@ -10,7 +10,7 @@
 
 Originally, `kitten` was created as a ruby gem and intended to be used in a Rails application. All assets were managed by [Sprockets](https://….com/rails/sprockets). The more we worked on it, the more we realized we needed an separate stack to manage all our front assets. 
 
-So, we created a `kitten` npm module (cf. [Release v0.3.0](https://github.com/KissKissBankBank/kitten/blob/master/CHANGELOG.md#v030---2016-08-01)) to expose `kitten` scss paths. This module enable developers to use `kitten` in a NodeJS ecosystem.
+So, we created a `kitten` npm module (cf. [Release v0.3.0](https://github.com/KissKissBankBank/kitten/blob/master/CHANGELOG.md#v030---2016-08-01)) to expose `kitten` load paths. This module enable developers to use `kitten` in a NodeJS ecosystem.
 
 We finally decided to use [webpack](https://webpack.github.io/) to manage all our front assets for the styleguide and get rid of Sprockets.
 
