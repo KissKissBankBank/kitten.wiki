@@ -14,6 +14,8 @@ So, we created a `kitten` npm module (cf. [Release v0.3.0](https://github.com/Ki
 
 We finally decided to use [webpack](https://webpack.github.io/) to manage all our front assets for the styleguide and get rid of Sprockets.
 
+This sheet lists some tips on how to setup your webpack configuration to use `kitten`. If you don't know anything about webpack, you can check out [this tutorial](http://webpack.github.io/docs/tutorials/getting-started/) to understand the basic principles of this bundler.
+
 ## Configuration
 
 **Install webpack**:
@@ -162,8 +164,12 @@ var config = {
        // other loaders
        …,
 
-       { test: /\.(svg|png|jpe?g)$/, loaders: ['file?name=images/[name]-[hash].[ext]'] },
+       { test: /\.(svg|png|jpe?g)$/, loaders: ['file'] },
      ],
   },
 };
 ```
+
+By default, all the images that matches the regular expression will be created in your in your `publicPath` folder and named by their hashes. For example, if your public path is `public/assets`, a image `my-icon.svg` will be `public/assets/f8bc006cd590a4ed339aecd937665bc8.svg`.
+
+If you want to setup a custom name to the image files, you can use file-loader [filename templates](https://github.com/webpack/file-loader#filename-templates).
