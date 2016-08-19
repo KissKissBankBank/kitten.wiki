@@ -7,7 +7,7 @@
 ## Installation 
 
 `kitten` is both a gem and a npm module:
-- The npm module exposes the scss and js assets. It can be used on its own.
+- The npm module exposes the `scss` and `js` assets. It can be used on its own.
 - The gem provides a [styleguide](kitten/wiki/Styleguide) when it is included in a Rails application.
 
 Here are some documentation sheets on installation for your app:
