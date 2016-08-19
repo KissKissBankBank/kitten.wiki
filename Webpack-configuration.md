@@ -14,7 +14,7 @@ So, we created a `kitten` npm module (cf. [Release v0.3.0](https://github.com/Ki
 
 We finally decided to use [webpack](https://webpack.github.io/) to manage all our front assets for the styleguide and get rid of Sprockets.
 
-This sheet lists some tips on how to setup your webpack configuration to use `kitten`. If you don't know anything about webpack, you can check out [this tutorial](http://webpack.github.io/docs/tutorials/getting-started/) to understand the basic principles of this bundler.
+This sheet lists some tips on how to setup your webpack configuration to use `kitten`. If you don't know anything about webpack, you can check out [this tutorial](http://webpack.github.io/docs/tutorials/getting-started/) to understand the basic principles of the bundler.
 
 ## Configuration
 
