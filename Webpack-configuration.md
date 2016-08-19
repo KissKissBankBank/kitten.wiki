@@ -170,7 +170,7 @@ var config = {
 };
 ```
 
-By default, all the images that matches the regular expression will be created in your in your `publicPath` folder and named by their hashes. 
+By default, all the images that match the regular expression will be created in your in your [public path](http://webpack.github.io/docs/configuration.html#output-publicpath) folder and named by their hashes. 
 
 Example:
 - your public path is `public/assets`;
