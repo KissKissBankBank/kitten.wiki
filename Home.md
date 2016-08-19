@@ -15,7 +15,7 @@ Here are some documentation sheets on installation for your app:
 
 ## Contributing
 
-If you want to contribute to our project, we advise you to read these guidelines documentation sheets:
+If you want to contribute to our project, we advise you to read these guidelines:
 - [[Contribution guidelines]]
 - [[Create a new component]]
 
