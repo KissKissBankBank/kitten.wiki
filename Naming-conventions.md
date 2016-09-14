@@ -64,6 +64,7 @@ is-widelyOpened
 
   // Position
   display: …;
+  position: …;
   top: …;
   right: …;
   bottom: …;
