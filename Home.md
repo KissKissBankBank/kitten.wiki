@@ -20,4 +20,4 @@ If you want to contribute to our project, we advise you to read these guidelines
 - [[Create a new component]]
 
 ## Styleguide
-Our library provides a styleguide page if you include `kitten` with the gem in a Rails application. [Read more about the styleguide](kitten/wiki/Styleguide).
+Our library provides a styleguide page if you include `kitten` with the gem in a Rails application.
