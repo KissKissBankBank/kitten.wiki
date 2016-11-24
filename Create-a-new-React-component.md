@@ -1,5 +1,7 @@
 # Create a new component React
 
+You can create a new component in `assets/javascripts/kitten/` folder.
+
 ## Structure
 
 ```js
