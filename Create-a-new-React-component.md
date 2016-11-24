@@ -68,3 +68,19 @@ FooBar.defaultProps = {
 // Export component.
 export default FooBar
 ```
+
+## Usage
+
+To use this component, you must add it to the application client (client/entries/app-kitten.js`) and save it in the map of the components that can be accessed on the application.
+
+```js
+…
+import FooBar from 'kitten/components/foobar'
+…
+ReactOnRails.register({
+  …,
+  FooBar,
+  …,
+})
+```
+ 
