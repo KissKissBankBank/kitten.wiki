@@ -87,7 +87,3 @@ ReactOnRails.register({
   …,
 })
 ```
-
-## Usage in app
-
-…
