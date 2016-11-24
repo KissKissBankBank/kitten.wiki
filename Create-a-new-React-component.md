@@ -1,0 +1,70 @@
+# Create a new component React
+
+## Structure
+
+```js
+// Imports (librairies, other components…).
+import React from 'react'
+import classNames from 'classnames'
+import objectAssign from 'core-js/library/fn/object/assign'
+import OtherComponent from 'kitten/components/other-component'
+
+// React component class.
+class FooBar extends React.component {
+
+  // Constructor.
+  constructor(props) {
+    super(props) // props if you use this.props in your constructor.
+    …
+    this.handleClick = this.handleClick.bind(this)
+  }
+
+  // Mount/Unmount/Receive/Update…
+  componentDidMount() {}
+  componentWillUnmount() {}
+  componentWillReceiveProps() {}
+  componentWillUpdate() {}
+
+  // Component methods.
+  getFoobarId() {
+    return 'k-FooBar'
+  }
+
+  // Component listener callbacks.
+  handleClick(event) {
+    event.stopPropagation()
+    event.preventDefault()
+
+    …
+  }
+
+  // Rendering.
+  render() {
+    const foobarClassName = classNames('k-FooBar', this.props.className)
+
+    return(
+      <div ref="foobar" 
+           id={ this.getFoobarId() }
+           className={ foobarClassName }
+           onClick={ this.handleClick }>
+        <h1>{ title }</h1>
+
+        <OtherComponent />
+      </div>
+    )
+  }
+}
+
+// Type checking.
+FooBar.propTypes = {
+  title: React.PropTypes.string,
+}
+
+// Default props.
+FooBar.defaultProps = {
+  title: 'FooBar',
+}
+
+// Export component.
+export default FooBar
+```
