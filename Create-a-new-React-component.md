@@ -3,7 +3,7 @@
 ## Structure
 
 ```js
-# [assets/javascripts/kitten/foobar.js]
+// [assets/javascripts/kitten/foobar.js]
 
 // Imports (librairies, other components…).
 import React from 'react'
@@ -76,7 +76,7 @@ export default FooBar
 To use this component, you must add it to the application client and save it in the map of the components that can be accessed on the application.
 
 ```js
-# [client/entries/app-kitten.js]
+// [client/entries/app-kitten.js]
 
 …
 import FooBar from 'kitten/components/foobar'
