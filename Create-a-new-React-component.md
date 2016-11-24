@@ -71,7 +71,7 @@ FooBar.defaultProps = {
 export default FooBar
 ```
 
-## Usage
+## Importation in app
 
 To use this component, you must add it to the application client and save it in the map of the components that can be accessed on the application.
 
@@ -87,4 +87,7 @@ ReactOnRails.register({
   …,
 })
 ```
- 
+
+## Usage in app
+
+…
