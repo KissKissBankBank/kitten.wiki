@@ -8,7 +8,9 @@ As `kitten` is a library intended to be used on several platforms and by many pe
 - [[Naming conventions]]
 - [[Create a new component]]
 
-## React components
+## React 
+
+- [[Create a new React component]]
 
 ## Npm module development
 
