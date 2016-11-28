@@ -1,6 +1,6 @@
 ## Components
 
-To name CSS components, use upper camel case, prefixed with `k-`. For example `k-MyThing`.
+To name CSS components, use upper camel case, prefixed with `k-`. For example `k-AgePicker`.
 
 ## Modificators
 
