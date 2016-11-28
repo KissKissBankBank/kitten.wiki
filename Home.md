@@ -18,7 +18,7 @@ Here are some documentation sheets on installation for your app:
 If you want to contribute to our project, we advise you to read these guidelines:
 - [[Contribution guidelines]]
 - [[Create a new component]]
-- [[Naming things]]
+- [[Naming components]]
 
 ## Styleguide
 Our library provides a styleguide page if you include `kitten` with the gem in a Rails application.
