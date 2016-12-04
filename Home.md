@@ -15,10 +15,25 @@ Here are some documentation sheets on installation for your app:
 
 ## Contributing
 
-If you want to contribute to our project, we advise you to read these guidelines:
-- [[Contribution guidelines]]
+As `kitten` is a library intended to be used on several platforms and by many people, we want it to be as scalable as possible. With this purpose in mind, we listed some best practices and conventions to follow when writing CSS, Sass and JavaScript for this project.
+
+### CSS components
+
+- [[CSS writing]]
+- [[Naming conventions]]
 - [[Create a new component]]
-- [[Naming components]]
+
+### React 
+
+- [[Create a new React component]]
+
+### Npm module development
+
+- [[Installation]]
+- [[Updating package.json]]
+
+### Gem
+- [[Dummy style guide]]
 
 ## Styleguide
 Our library provides a styleguide page if you include `kitten` with the gem in a Rails application.
