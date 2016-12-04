@@ -7,6 +7,7 @@
   * [Utility classes](#utility-classes)
   * [Component's state classes](#components-state-classes)
   * [Order's styles](#orders-styles)
+  * [Modificators](#modificators)
 2. [Sass](#sass)
   * [Files](#files)
   * [Variables and map keys](#variables-and-map-keys)
@@ -100,6 +101,12 @@ is-widelyOpened
   cursor: …;
 }
 ```
+
+### Modificators
+
+On buttons, we use the periodic table of elements to name buttons: `hydrogen`, `helium`, `lithium`, `beryllium`, `boron`… For example `k-Button--hydrogen`.
+
+[![Periodic table of elements](http://sciencenotes.org/wp-content/uploads/2014/11/PeriodicTableBoilingPoint.png)](http://sciencenotes.org/wp-content/uploads/2014/11/PeriodicTableBoilingPoint.png)
 
 ## Sass
 
