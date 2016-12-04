@@ -1,6 +1,6 @@
 # Welcome to kitten!
 
-`kitten` is a components library for Sass. It is meant to be used on KissKissBankBank & Co platforms.
+`kitten` is a front-end components library based on Sass and React. It is meant to be used on KissKissBankBank & Co platforms.
 
 ![Cute kitten](https://placekitten.com/g/500/320)
 
