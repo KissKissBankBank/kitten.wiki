@@ -18,6 +18,8 @@ This sheet lists some tips on how to setup your webpack configuration to use `ki
 - [this tutorial](http://webpack.github.io/docs/tutorials/getting-started/) to understand the basic principles of the bundler;
 - [this documentation](http://webpack.github.io/docs/stylesheets.html) to know how to use webpack for stylesheets.
 
+**TODO: update this page with React components compilation configuration.**
+ 
 ## Configuration
 
 **Install webpack**:
