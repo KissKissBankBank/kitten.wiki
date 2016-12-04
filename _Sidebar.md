@@ -1,3 +1,9 @@
 * Installation
   * [[Webpack configuration]]
-* [[Contribution guidelines]]
+* Contribution guidelines
+  * CSS components
+    - [[CSS writing]]
+    - [[Naming conventions]]
+    - [[Create a new component]]
+  * React
+    - [[Create a new React component]]
