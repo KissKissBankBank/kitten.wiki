@@ -123,7 +123,7 @@ Pour savoir quelle est la valeur de la `step`, il faut imaginer que chaque step 
        );
      }
 
-Petit conseil de collègue sympa :
- - Toujours penser à mettre à jour le fichier `CHANGELOG.md` (pour éviter les foudres de Fanny)
+Petits conseils de collègue sympa :
+ - Toujours penser à mettre à jour le fichier `CHANGELOG.md`, pour éviter les foudres de Fanny.
  - Le point à la fin de la phrase sinon ce sera les foudres de Bastien !
- - Respecter les 80 caractères sur 1 ligne sinon Sunny risque de vous un commentaire du type `80 chars`
+ - Respecter les 80 caractères sur 1 ligne sinon Sunny risque de vous un commentaire du type `80 chars`.
