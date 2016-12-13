@@ -21,32 +21,27 @@ Mais pour votre culture personnelle, il est quand même intéressant de connaît
 exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 
 ```html  
-        <%= example 'Link box' do %>
-          <a class="k-LinkBox" href="#">
-            <div class="k-LinkBox__container">
-              <div class="k-LinkBox__paragraph">
-                <p class="k-LinkBox__title">Lorem ipsum dolor sit amet</p>
-                <p class="k-LinkBox__text">Aenean leo ligula, porttitor eu, vitae eleifend ac, enimiquam ante.</p>
-             </div>
+<%= example 'Link box' do %>
+  <a class="k-LinkBox" href="#">
+    <div class="k-LinkBox__container">
+      <div class="k-LinkBox__paragraph">
+        <p class="k-LinkBox__title">Lorem ipsum dolor sit amet</p>
+        <p class="k-LinkBox__text">Aenean leo ligula, porttitor eu, vitae eleifend ac, enimiquam ante.</p>
+      </div>
 
-             <div class="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
-               <span title="Suivant" class="k-LinkBox__button
-                                            k-ButtonIcon
-                                            k-ButtonIcon--hydrogen
-                                            k-ButtonIcon--tiny
-                                            k-ButtonIcon--withoutHover
-                                            k-ButtonIcon--verticalArrow">
-                 <svg class="k-ButtonIcon__svg"
-                      xmlns="http://www.w3.org/2000/svg"
-                   viewBox="0 0 10 10">
-                   <path d="M7.828,5L6.414,6.413L2.172,2.172l1.414-1.415L7.828,5z"/>
-                   <path d="M7.828,5L3.586,9.243L2.172,7.827l4.242-4.241L7.828,5z"/>
-                 </svg>
-               </span>
-             </div>
-           </div>
-          </a>
-        <% end %>
+      <div class="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
+        <span title="Suivant" class="k-LinkBox__button
+                                     k-ButtonIcon
+                                     k-ButtonIcon--hydrogen
+                                     k-ButtonIcon--tiny
+                                     k-ButtonIcon--withoutHover
+                                     k-ButtonIcon--verticalArrow">
+          <svg class="k-ButtonIcon__svg"> … </svg>
+        </span>
+      </div>
+    </div>
+  </a>
+<% end %>
 ```
 
 
@@ -54,14 +49,16 @@ exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
  exemple : `app/views/kitten/groups/components/organisms/_box.html.erb`
 
 ```html
-        <%= render_component 'components/organisms/box/link-box' %>
+<%= render_component 'components/organisms/box/link-box' %>
 ```
 
 
 - créer `kitten/app/views/layouts/kitten/components`
 exemple : `app/views/layouts/kitten/components.html.erb`
  
-        <%= render_group 'components/organisms/box' %>
+```html
+<%= render_group 'components/organisms/box' %>
+```
 
 Pour voir le composant en dehors du styleguide, taper l'url : kitten/components/organisms/box/link-box
 
@@ -81,22 +78,21 @@ Partie création des styles
         `kitten/assets/stylesheets/kitten/_default-config.scss`
 
 ```sass
-          @mixin k-LinkBox { … 
+@mixin k-LinkBox { … 
 
-           // Base
-           $color: map-get($k-colors, 'font-1');
-           $background-color: map-get($k-colors, 'background-1');
-           $border-color: map-get($k-colors, 'line-1');
+  // Base
+  $color: map-get($k-colors, 'font-1');
+  $background-color: map-get($k-colors, 'background-1');
+  $border-color: map-get($k-colors, 'line-1');
+  …
 
-           …
-
-           .k-LinkBox { … }
-         }
+  .k-LinkBox { … }
+}
 ```
-       assets/stylesheets/_kitten.scss`
+   `assets/stylesheets/_kitten.scss`
        
 ```sass 
-        @import kitten/organisms/box/link-box;
+@import kitten/organisms/box/link-box;
 ```
 
 ### Les maps
@@ -117,18 +113,20 @@ Modular Scale permet de se référer à une grille de taille de `font` proportio
 
 Pour savoir quelle est la valeur de la `step`, il faut imaginer que chaque step serait une marche d'un escalier et que la step de base serait la `step: 0` qui correspond à une base `font-size: 16px` que l'on a fixé nous-même dès le début.
 
+```css
    ex : step: 1 -> font-size: 18px;
         step: 0 -> font-size: 16px;
         step: -1 -> font-size: 14.2px;
-     
-     @mixin k-TypographyScale {
-       $styles: (
-         ParagraphMd: (
-           family: 'source-sans',
-           step: 0,
-         ),
-       );
-     }
+```
+```sass
+@mixin k-TypographyScale {
+  $styles: (
+    ParagraphMd: (
+      family: 'source-sans',
+      step: 0,
+    ),
+  );
+}
 
 Petits conseils de collègue sympa :
  - Toujours penser à mettre à jour le fichier `CHANGELOG.md`, pour éviter les foudres de Fanny.
