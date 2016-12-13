@@ -1,4 +1,4 @@
-# New composant 
+# Nouveau composant 
 L'exemple fait référence au composant `k-LinkBox` et `k-LinkBox--withIcon`
 
 ## Identifier le composant 
@@ -15,7 +15,8 @@ Mais pour votre culture personnelle, il est quand même intéressant de les diff
 
 ## Création des différents fichiers : 
 ### views : 
- create `kitten/app/views/kitten/components/{type}/{group}/{the-name}.html.erb`
+
+ créer `kitten/app/views/kitten/components/{type}/{group}/{the-name}.html.erb`
  - `app/views/kitten/components/organisms/box/link-box.html.erb`
 
         <%= example 'Link box' do %>
