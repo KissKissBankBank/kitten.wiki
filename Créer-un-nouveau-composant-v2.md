@@ -75,6 +75,7 @@ La partie en commentaire va permettre à chacun de comprendre comment est constr
    - Ajout des styles scss `@include k-LinkBox`.
    - Exemple html de l'utilisation de ce composant.
 
+Faire un chapitre dans la map
 Partie création des styles 
    - créer les variables, pour les couleurs se référer au fichier : 
         `kitten/assets/stylesheets/kitten/_default-config.scss`
@@ -132,4 +133,4 @@ Pour savoir quelle est la valeur de la `step`, il faut imaginer que chaque step 
 Petits conseils de collègue sympa :
  - Toujours penser à mettre à jour le fichier `CHANGELOG.md`, pour éviter les foudres de Fanny.
  - Le point à la fin de la phrase sinon ce sera les foudres de Bastien !
- - Respecter les 80 caractères sur 1 ligne sinon Sunny risque de vous un commentaire du type `80 chars`.
+ - Respecter les 80 caractères sur 1 ligne sinon Sunny risque de vous faire un commentaire du type `80 chars`.
