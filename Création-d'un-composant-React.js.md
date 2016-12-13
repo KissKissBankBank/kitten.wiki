@@ -5,14 +5,13 @@
        import React from 'react'
        import classNames from 'classnames'
 
-
+```js
       class LinkBox extends React.Component {
  
         renderIcon() {
           if (this.props.iconDisplay) {
             return (
               <div className="k-LinkBox__icon">
-                <div dangerouslySetInnerHTML={{__html: this.props.iconSrc}@dnn} />
               </div>
             )
           }
@@ -23,6 +22,7 @@
             'k-LinkBox',
             { 'k-LinkBox--withIcon': this.props.iconDisplay },
           )
+````
 
 - Reprendre le code du html et le placer ici.
 
@@ -45,12 +45,7 @@ Placer des `props` sur les éléments (title, text, images, ...) qui sont suscep
                                                    k-ButtonIcon--tiny
                                                    k-ButtonIcon--withoutHover
                                                    k-ButtonIcon--verticalArrow">
-                    <svg className="k-ButtonIcon__svg"
-                         xmlns="http://www.w3.org/2000/svg"
-                         viewBox="0 0 10 10">
-                      <path d="M7.828,5L6.414,6.413L2.172,2.172l1.414-1.415L7.828,5z"/>
-                      <path d="M7.828,5L3.586,9.243L2.172,7.827l4.242-4.241L7.828,5z"/>
-                    </svg>
+                    <svg className="k-ButtonIcon__svg"> … </svg>
                   </span>
                 </div>
               </div>
@@ -67,15 +62,24 @@ Valeurs pour défaut :
         href: '#',
       }
 
-Ne pas oublier d'exporter le fichier : 
+Ne pas oublier d'exporter le composant : 
 
       export default LinkBox
 
+Puis ajouter les liens des .js crée dans `app-kitten.js`.
+Rentre accessible le composant dans l'application
+A classer par ordre alphabétique.
 
-Le fichier .html est remplacé
-- créer `kitten/components/organisms/box/link-box.html.erb`
+           import LinkBox from 'kitten/components/box/link-box'
 
-Récapituler les props utilisées ( équivalent des variables pour React)
+Tout en bas du fichier mettre le nom du composant React.
+
+           LinkBox,
+
+Le fichier .html est modifié
+- `kitten/components/organisms/box/link-box.html.erb`
+
+Récapituler les props utilisées : 
 
       <%= example 'Link box' do %>
         <%= react_component('LinkBox', props: {
@@ -87,11 +91,3 @@ Récapituler les props utilisées ( équivalent des variables pour React)
       <% end %>
 
 
-Puis ajouter les les liens des .js crée dans `app-kitten.js`.
-A classer par ordre alphabétique.
-
-           import LinkBox from 'kitten/components/box/link-box'
-
-Tout en bas du fichier mettre le nom du composant React.
-
-           LinkBox,
