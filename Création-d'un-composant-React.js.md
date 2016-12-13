@@ -30,32 +30,33 @@ class LinkBox extends React.Component {
 Les `class` sont remplacées par `className`
 Placer des `props` sur les éléments (title, text, images, ...) qui sont susceptibles d'être modifié.
 
-          return (
-            <a className= { linkBoxClassNames } href={ this.props.href } >
-              <div className="k-LinkBox__container">
-                { this.renderIcon() }
-                <div className="k-LinkBox__paragraph">
-                  <p className="k-LinkBox__title">{ this.props.title } </p>
-                  <p className="k-LinkBox__text">{ this.props.text } </p>
-                </div>
+```js
+    return (
+      <a className= { linkBoxClassNames } href={ this.props.href } >
+        <div className="k-LinkBox__container">
+          { this.renderIcon() }
+          <div className="k-LinkBox__paragraph">
+            <p className="k-LinkBox__title">{ this.props.title } </p>
+            <p className="k-LinkBox__text">{ this.props.text } </p>
+          </div>
+ 
+          <div className="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
+            <span title="Suivant" className="k-LinkBox__button
+                                             k-ButtonIcon
+                                             k-ButtonIcon--hydrogen
+                                             k-ButtonIcon--tiny
+                                             k-ButtonIcon--withoutHover
+                                             k-ButtonIcon--verticalArrow">
+              <svg className="k-ButtonIcon__svg"> … </svg>
+            </span>
+          </div>
+        </div>
+      </a>
+    )
+  }
+}
 
-                <div className="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
-                  <span title="Suivant" className="k-LinkBox__button
-                                                   k-ButtonIcon
-                                                   k-ButtonIcon--hydrogen
-                                                   k-ButtonIcon--tiny
-                                                   k-ButtonIcon--withoutHover
-                                                   k-ButtonIcon--verticalArrow">
-                    <svg className="k-ButtonIcon__svg"> … </svg>
-                  </span>
-                </div>
-              </div>
-            </a>
-          )
-        }
-      }
-
-
+```
 Valeurs pour défaut : 
 
       LinkBox.defaultProps = {
