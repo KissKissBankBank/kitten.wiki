@@ -9,7 +9,7 @@ Mais pour votre culture personnelle, il est quand intéressant de les différenc
 - une molecule : c'est un composant qui vit avec plusieurs `atoms. (button icon and words)
 - un organisme : c'est un composant plus complexe qui n'hésite plusieurs atoms ou molécules qui peuvent vivre indépendamment les uns des autres.
 
-![](http://bradfrost.com/wp-content/uploads/2013/06/atomic-design.png)
+![](http://www.space48.com/wp-content/uploads/atomic_design2.png)
 Création des différents fichiers : 
 Views : 
  - app/views/kitten/components/{type}organisms/box/link-box.html.erb
