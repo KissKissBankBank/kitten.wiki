@@ -12,13 +12,17 @@ Mais pour votre culture personnelle, il est quand intéressant de les différenc
 
 Création des différents fichiers : 
 Views : 
-  app/views/kitten/components/organisms/box/link-box.html.erb
+ - app/views/kitten/components/organisms/box/link-box.html.erb
+ create `spec/dummy/app/assets/stylesheets/{type}/{group}/_{the-name}.scss`
 
-- create `spec/dummy/app/assets/stylesheets/{type}/{group}/_{the-name}.scss`
-
-        @include k-{theName}((
-          color: $dummy-red
-        ));
+        <%= example 'Link box' do %>
+          <%= react_component('LinkBox', props: {
+            title: 'Lorem Ipsum ',
+            text: 'Aenean leo ligula, porttitor eu, vitae eleifend
+               ac, enimiquam ante.',
+            }
+          ) %>
+        <% end %>
 
   groups: 
     app/views/kitten/groups/components/organisms/_box.html.erb 
