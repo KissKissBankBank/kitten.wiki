@@ -46,7 +46,9 @@ La partie en commentaire va permettre à chacun de comprendre comment est constr
    - Appel du html - bout de code représentatif de la construction du composant.
 
    - créer les variables 
-      - pour les couleurs se référer au fichier : `kitten/assets/stylesheets/kitten/_default-config.scss`
+      - pour les couleurs se référer au fichier : 
+        `kitten/assets/stylesheets/kitten/_default-config.scss`
+
          @mixin k-LinkBox { … 
            // Base
            $color: map-get($k-colors, 'font-1');
@@ -58,3 +60,13 @@ La partie en commentaire va permettre à chacun de comprendre comment est constr
            .k-LinkBox { … }
          }
 
+       `assets/stylesheets/_kitten.scss`
+        
+        `@import kitten/organisms/box/link-box;`
+
+Passer les maps de couleurs
+       - `spec/dummy/client/stylesheets/kitten/_{type}.scss`
+       soit elle est écrite directement dans ce fichier quand elle est en option,
+       soit la map est passée directement dans le _{the-name}.scss 
+ 
+    
