@@ -1,6 +1,6 @@
 L'exemple fait référence au composant `k-LinkBox` et `k-LinkBox--withIcon 
 
-1ère étape : savoir si le composant est un `atom`, une `molécule` ou un `organism`.
+1ère étape : savoir si le composant est un `atom`, une `molecule` ou un `organism`.
 Ici pour cette exemple c'est un `organism`
 
 Comment les différencier les types de composants !! (ça c'est une très bonne question, qui sert presque à rien, étant donné que nous avons décidé de simplifier le rangement en gardant que les `groups`).
@@ -10,10 +10,11 @@ Mais pour votre culture personnelle, il est quand intéressant de les différenc
 - un organisme : c'est un composant plus complexe qui n'hésite plusieurs atoms ou molécules qui peuvent vivre indépendamment les uns des autres.
 
 ![](http://www.space48.com/wp-content/uploads/atomic_design2.png)
+
 Création des différents fichiers : 
-Views : 
- - app/views/kitten/components/{type}organisms/box/link-box.html.erb
- create `spec/dummy/app/assets/stylesheets/{type}/{group}/_{the-name}.scss`
+views : 
+ create `kitten/app/views/kitten/components/{type}/{group}/{the-name}.html.erb`
+ - `app/views/kitten/components/organisms/box/link-box.html.erb`
 
         <%= example 'Link box' do %>
           <%= react_component('LinkBox', props: {
@@ -24,8 +25,36 @@ Views :
           ) %>
         <% end %>
 
-  groups: 
-  - app/views/kitten/groups/components/organisms/_box.html.erb 
+ create `kitten/app/views/kitten/components/{type}/_{the-name}.html.erb`
+ - app/views/kitten/groups/components/organisms/_box.html.erb 
 
         <%= render_component 'components/organisms/box/link-box' %>
         <%= render_component 'components/organisms/box/link-box-with-icon' %>
+
+create `kitten/app/views/layouts/kitten/components
+- app/views/layouts/kitten/components.html.erb
+ 
+        <%= render_group 'components/organisms/box' %>
+
+
+Stylesheets :
+ - assets/stylesheets/kitten/organisms/box/_link-box.scss
+La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ce à quoi il faire référence …
+   - Préciser en commentaire le group auquel appartient le composant. 
+   - Les différents composants modificateurs s'il en possède.
+   - Appel de la scss `@include k-LinkBox`.
+   - Appel du html - bout de code représentatif de la construction du composant.
+
+   - créer les variables 
+      - pour les couleurs se référer au fichier : `kitten/assets/stylesheets/kitten/_default-config.scss`
+         @mixin k-LinkBox { … 
+           // Base
+           $color: map-get($k-colors, 'font-1');
+           $background-color: map-get($k-colors, 'background-1');
+           $border-color: map-get($k-colors, 'line-1');
+
+           …
+
+           .k-LinkBox { … }
+         }
+
