@@ -2,26 +2,27 @@
     
 - créer `kitten/components/box/link-box.js`
 
-       import React from 'react'
-       import classNames from 'classnames'
+```js
+  import React from 'react'
+  import classNames from 'classnames'
+```
 
 ```js
-      class LinkBox extends React.Component {
+   class LinkBox extends React.Component {
  
-        renderIcon() {
-          if (this.props.iconDisplay) {
-            return (
-              <div className="k-LinkBox__icon">
-              </div>
-            )
-          }
-        }
+     renderIcon() {
+       if (this.props.iconDisplay) {
+         return (
+           <div className="k-LinkBox__icon"> … </div>
+         )
+       }
+     }
 
-        render() {
-          let linkBoxClassNames = classNames(
-            'k-LinkBox',
-            { 'k-LinkBox--withIcon': this.props.iconDisplay },
-          )
+     render() {
+       let linkBoxClassNames = classNames(
+         'k-LinkBox',
+         { 'k-LinkBox--withIcon': this.props.iconDisplay },
+       )
 ````
 
 - Reprendre le code du html et le placer ici.
