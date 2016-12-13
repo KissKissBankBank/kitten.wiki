@@ -1,9 +1,9 @@
 # Nouveau composant 
-L'exemple fait référence au composant `k-LinkBox` et `k-LinkBox--withIcon`
+L'exemple fait référence au composant `k-LinkBox`.
 
 ## Identifier le composant 
 1ère étape : savoir si le composant est un `atom`, une `molecule` ou un `organism`.
-Ici pour cette exemple c'est un `organism`
+Ici pour cette exemple c'est un `organism`, car il est composé d'un atom (buttonIcon). 
 
 Comment différencier les différents types de composants ? (ça c'est une très bonne question, qui sert presque à rien, étant donné que nous avons décidé de simplifier le rangement en gardant que les `groups`).
 Mais pour votre culture personnelle, il est quand même intéressant de connaître les différences :
@@ -18,8 +18,9 @@ Mais pour votre culture personnelle, il est quand même intéressant de connaît
 ### Commencer par la view
 
 - créer `kitten/app/views/kitten/components/{type}/{group}/{the-name}.html.erb`
-`app/views/kitten/components/organisms/box/link-box.html.erb`
+exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 
+```html  
         <%= example 'Link box' do %>
           <a class="k-LinkBox" href="#">
             <div class="k-LinkBox__container">
@@ -46,7 +47,7 @@ Mais pour votre culture personnelle, il est quand même intéressant de connaît
            </div>
           </a>
         <% end %>
-
+```
 
 
  - créer `kitten/app/views/kitten/components/{type}/_{the-name}.html.erb`
