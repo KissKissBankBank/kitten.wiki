@@ -90,8 +90,7 @@ Récapituler les props utilisées :
 <%= example 'Link box' do %>
   <%= react_component('LinkBox', props: {
     title: 'Lorem Ipsum ',
-    text: 'Aenean leo ligula, porttitor eu, vitae eleifend
-          ac, enimiquam ante.',
+    text: 'Aenean leo ligula, porttitor eu, vitae eleifend ac, enimiquam ante.',
     }
   ) %>
 <% end %>
