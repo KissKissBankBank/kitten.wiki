@@ -13,34 +13,56 @@ Mais pour votre culture personnelle, il est quand même intéressant de les diff
 
 ![](http://www.space48.com/wp-content/uploads/atomic_design2.png)
 
-## Création des différents fichiers : 
-### views : 
+## Création des différents fichiers
+
+### views 
 
  créer `kitten/app/views/kitten/components/{type}/{group}/{the-name}.html.erb`
  - `app/views/kitten/components/organisms/box/link-box.html.erb`
 
         <%= example 'Link box' do %>
-          <%= react_component('LinkBox', props: {
-            title: 'Lorem Ipsum ',
-            text: 'Aenean leo ligula, porttitor eu, vitae eleifend
-               ac, enimiquam ante.',
-            }
-          ) %>
+          <a class="k-LinkBox k-LinkBox--withIcon" href="#">
+            <div class="k-LinkBox__container">
+              <div class="k-LinkBox__paragraph">
+                <p class="k-LinkBox__title">Lorem ipsum dolor sit amet</p>
+                <p class="k-LinkBox__text">Aenean leo ligula, porttitor eu, vitae eleifend ac, enimiquam ante.</p>
+             </div>
+
+             <div class="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
+               <span title="Suivant" class="k-LinkBox__button
+                                            k-ButtonIcon
+                                            k-ButtonIcon--hydrogen
+                                            k-ButtonIcon--tiny
+                                            k-ButtonIcon--withoutHover
+                                            k-ButtonIcon--verticalArrow">
+                 <svg class="k-ButtonIcon__svg"
+                      xmlns="http://www.w3.org/2000/svg"
+                   viewBox="0 0 10 10">
+                   <path d="M7.828,5L6.414,6.413L2.172,2.172l1.414-1.415L7.828,5z"/>
+                   <path d="M7.828,5L3.586,9.243L2.172,7.827l4.242-4.241L7.828,5z"/>
+                 </svg>
+               </span>
+             </div>
+           </div>
+          </a>
         <% end %>
 
- create `kitten/app/views/kitten/components/{type}/_{the-name}.html.erb`
+
+ créer `kitten/app/views/kitten/components/{type}/_{the-name}.html.erb`
  - app/views/kitten/groups/components/organisms/_box.html.erb 
 
         <%= render_component 'components/organisms/box/link-box' %>
         <%= render_component 'components/organisms/box/link-box-with-icon' %>
 
-create `kitten/app/views/layouts/kitten/components
+
+créer `kitten/app/views/layouts/kitten/components`
 - app/views/layouts/kitten/components.html.erb
  
         <%= render_group 'components/organisms/box' %>
 
 
-### Stylesheets :
+### Stylesheets
+
  - assets/stylesheets/kitten/organisms/box/_link-box.scss
 La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ce à quoi il faire référence …
    - Préciser le group auquel appartient le composant. 
@@ -65,7 +87,7 @@ La partie en commentaire va permettre à chacun de comprendre comment est constr
 
        `assets/stylesheets/_kitten.scss`
         
-        `@import kitten/organisms/box/link-box;`
+        @import kitten/organisms/box/link-box;
 
 ### Les maps
        - `spec/dummy/client/stylesheets/kitten/_{type}.scss`
@@ -73,3 +95,44 @@ La partie en commentaire va permettre à chacun de comprendre comment est constr
        soit la map est passée directement dans le _{the-name}.scss 
  
     
+### Les mixins
+       - `stylesheets/kitten/helpers/typography/_scale.scss`
+
+http://www.modularscale.com/
+Modular Scale permet de se référer à une grille de taille de font proportionnelle à partir d'un `ratio`, ici on utilise le `ratio 1.125` sur une `base de 1em`.
+
+Pour savoir quelle est la valeur de la `step`, il faut imaginer que chaque step serait une marche d'un escalier et que la step de base serait la `step: 0` se qui correspond à une base `font-size: 16px` que l'on a fixé dès le début.
+   ex : step: 1 -> font-size: 18px;
+        step: 0 -> font-size: 16px;
+        step: -1 -> font-size: 14.2px;
+     
+     @mixin k-TypographyScale {
+       $styles: (
+         ParagraphMd: (
+           family: 'source-sans',
+           step: 0,
+         ),
+       );
+     }
+
+### React.js
+    
+   - `kitten/components/box/link-box.js`
+
+       import React from 'react'
+       import classNames from 'classnames'
+
+
+
+
+
+
+
+
+
+
+
+
+
+Petit conseil de collègue sympa : Toujours penser à mettre à jour le fichier `CHANGELOG.md` (pour éviter les foudres de Fanny)
+et le point à la fin de la phrase sinon ce sera les foudres de Bastien !
