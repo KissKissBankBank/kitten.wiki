@@ -51,33 +51,36 @@ exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 
 
  - créer `kitten/app/views/kitten/components/{type}/_{the-name}.html.erb`
- `app/views/kitten/groups/components/organisms/_box.html.erb`
+ exemple : `app/views/kitten/groups/components/organisms/_box.html.erb`
 
+```html
         <%= render_component 'components/organisms/box/link-box' %>
-        <%= render_component 'components/organisms/box/link-box-with-icon' %>
+```
 
 
 - créer `kitten/app/views/layouts/kitten/components`
-`app/views/layouts/kitten/components.html.erb`
+exemple : `app/views/layouts/kitten/components.html.erb`
  
         <%= render_group 'components/organisms/box' %>
 
+Pour voir le composant en dehors du styleguide, taper l'url : kitten/components/organisms/box/link-box
 
 ### Stylesheets
 
-- créer `assets/stylesheets/kitten/organisms/box/_link-box.scss``
+- créer `assets/stylesheets/kitten/organisms/box/_link-box.scss`
 
-La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ce à quoi il faire référence …
+La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ceux à quoi il fait référence et va permettre de générer la documentation liée à SassDoc …
    - Préciser le groupe auquel appartient le composant. 
-   - Les différents composants modificateurs s'il en possède.
-   - Appel de la scss `@include k-LinkBox`.
-   - Appel du html dupliquer un bout de code représentatif de la construction du composant.
+   - Les différents class modificateurs s'il en possède.
+   - Ajout des styles scss `@include k-LinkBox`.
+   - Exemple html de l'utilisation de ce composant.
 
-Partie création du style 
+Partie création des styles 
    - créer les variables, pour les couleurs se référer au fichier : 
         `kitten/assets/stylesheets/kitten/_default-config.scss`
 
-         @mixin k-LinkBox { … 
+```sass
+          @mixin k-LinkBox { … 
 
            // Base
            $color: map-get($k-colors, 'font-1');
@@ -88,8 +91,8 @@ Partie création du style
 
            .k-LinkBox { … }
          }
-
-       `assets/stylesheets/_kitten.scss`
+```
+       assets/stylesheets/_kitten.scss`
         
         @import kitten/organisms/box/link-box;
 
