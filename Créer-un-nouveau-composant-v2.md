@@ -116,24 +116,5 @@ Pour savoir quelle est la valeur de la `step`, il faut imaginer que chaque step 
        );
      }
 
-### React.js
-    
-   - `kitten/components/box/link-box.js`
-
-       import React from 'react'
-       import classNames from 'classnames'
-
-
-
-
-
-
-
-
-
-
-
-
-
 Petit conseil de collègue sympa : Toujours penser à mettre à jour le fichier `CHANGELOG.md` (pour éviter les foudres de Fanny)
 et le point à la fin de la phrase sinon ce sera les foudres de Bastien !
