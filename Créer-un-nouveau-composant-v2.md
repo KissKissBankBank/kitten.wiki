@@ -127,6 +127,7 @@ step: -1 -> font-size: 14.2px;
     ),
   );
 }
+```
 
 Petits conseils de collègue sympa :
  - Toujours penser à mettre à jour le fichier `CHANGELOG.md`, pour éviter les foudres de Fanny.
