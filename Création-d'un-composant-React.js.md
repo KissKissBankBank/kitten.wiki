@@ -58,38 +58,41 @@ Placer des `props` sur les éléments (title, text, images, ...) qui sont suscep
 
 ```
 Valeurs pour défaut : 
-
-      LinkBox.defaultProps = {
-        iconDisplay: false,
-        href: '#',
-      }
+```js
+LinkBox.defaultProps = {
+  iconDisplay: false,
+  href: '#',
+}
+```
 
 Ne pas oublier d'exporter le composant : 
 
-      export default LinkBox
-
-Puis ajouter les liens des .js crée dans `app-kitten.js`.
+```js
+export default LinkBox
+```
+Puis ajouter les liens des `.js` crée dans `app-kitten.js`.
 Rentre accessible le composant dans l'application
 A classer par ordre alphabétique.
 
-           import LinkBox from 'kitten/components/box/link-box'
+```js
+import LinkBox from 'kitten/components/box/link-box'
+```
 
 Tout en bas du fichier mettre le nom du composant React.
-
-           LinkBox,
-
+```js
+LinkBox,
+```
 Le fichier .html est modifié
 - `kitten/components/organisms/box/link-box.html.erb`
 
 Récapituler les props utilisées : 
-
-      <%= example 'Link box' do %>
-        <%= react_component('LinkBox', props: {
-          title: 'Lorem Ipsum ',
-          text: 'Aenean leo ligula, porttitor eu, vitae eleifend
-              ac, enimiquam ante.',
-          }
-        ) %>
-      <% end %>
-
-
+```js
+<%= example 'Link box' do %>
+  <%= react_component('LinkBox', props: {
+    title: 'Lorem Ipsum ',
+    text: 'Aenean leo ligula, porttitor eu, vitae eleifend
+          ac, enimiquam ante.',
+    }
+  ) %>
+<% end %>
+```
