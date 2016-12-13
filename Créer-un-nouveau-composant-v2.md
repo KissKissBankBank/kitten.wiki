@@ -93,8 +93,10 @@ Partie création des styles
          }
 ```
        assets/stylesheets/_kitten.scss`
-        
+       
+```sass 
         @import kitten/organisms/box/link-box;
+```
 
 ### Les maps
 
