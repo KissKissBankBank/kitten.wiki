@@ -114,9 +114,9 @@ Modular Scale permet de se référer à une grille de taille de `font` proportio
 Pour savoir quelle est la valeur de la `step`, il faut imaginer que chaque step serait une marche d'un escalier et que la step de base serait la `step: 0` qui correspond à une base `font-size: 16px` que l'on a fixé nous-même dès le début.
 
 ```css
-   ex : step: 1 -> font-size: 18px;
-        step: 0 -> font-size: 16px;
-        step: -1 -> font-size: 14.2px;
+step: 1 -> font-size: 18px;
+step: 0 -> font-size: 16px;
+step: -1 -> font-size: 14.2px;
 ```
 ```sass
 @mixin k-TypographyScale {
