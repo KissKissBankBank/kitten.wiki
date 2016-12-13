@@ -91,8 +91,9 @@ La partie en commentaire va permettre à chacun de comprendre comment est constr
 
 ### Les maps
        - `spec/dummy/client/stylesheets/kitten/_{type}.scss`
-       soit elle est écrite directement dans ce fichier quand elle est en option,
-       soit la map est passée directement dans le _{the-name}.scss 
+
+   - soit elle est écrite directement dans ce fichier quand elle est en option,
+   - soit la map est passée directement dans le _{the-name}.scss 
  
     
 ### Les mixins
