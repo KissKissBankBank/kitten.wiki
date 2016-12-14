@@ -18,6 +18,7 @@ Mais pour votre culture personnelle, il est quand même intéressant de connaît
 ### Commencer par la view
 
 - créer `kitten/app/views/kitten/components/{type}/{group}/{the-name}.html.erb`
+
 exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 
 ```html  
@@ -50,6 +51,7 @@ Pour accéder à la vue via l'url :
 
 ### Ajout de la vue dans le styleguide
  - créer `kitten/app/views/kitten/components/{type}/_{group}.html.erb`
+
  exemple : `app/views/kitten/groups/components/organisms/_box.html.erb`
 
 ```html
