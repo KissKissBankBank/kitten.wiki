@@ -34,7 +34,6 @@ Placer des `props` sur les éléments (title, text, images, ...) qui sont suscep
     return (
       <a className= { linkBoxClassNames } href={ this.props.href } >
         <div className="k-LinkBox__container">
-          { this.renderIcon() }
           <div className="k-LinkBox__paragraph">
             <p className="k-LinkBox__title">{ this.props.title } </p>
             <p className="k-LinkBox__text">{ this.props.text } </p>
