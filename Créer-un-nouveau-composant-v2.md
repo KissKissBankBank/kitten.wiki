@@ -25,8 +25,8 @@ exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
   <a class="k-LinkBox" href="#">
     <div class="k-LinkBox__container">
       <div class="k-LinkBox__paragraph">
-        <p class="k-LinkBox__title">Lorem ipsum dolor sit amet</p>
-        <p class="k-LinkBox__text">Aenean leo ligula, porttitor eu, vitae eleifend ac, enimiquam ante.</p>
+        <p class="k-LinkBox__title"> … </p>
+        <p class="k-LinkBox__text"> … </p>
       </div>
 
       <div class="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
