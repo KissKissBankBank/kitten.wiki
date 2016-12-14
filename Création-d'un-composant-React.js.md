@@ -41,12 +41,7 @@ Placer des `props` sur les éléments (title, text, images, ...) qui sont suscep
           </div>
  
           <div className="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
-            <span title="Suivant" className="k-LinkBox__button
-                                             k-ButtonIcon
-                                             k-ButtonIcon--hydrogen
-                                             k-ButtonIcon--tiny
-                                             k-ButtonIcon--withoutHover
-                                             k-ButtonIcon--verticalArrow">
+            <span title="Suivant" className="k-LinkBox__button">
               <svg className="k-ButtonIcon__svg"> … </svg>
             </span>
           </div>
