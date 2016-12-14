@@ -55,7 +55,7 @@ Pour accéder à la vue via l'url :
 <%= render_component 'components/organisms/box/link-box' %>
 ```
 
-#### Ajout de la vue dans le styleguide
+### Ajout de la vue dans le styleguide
 
 - créer `kitten/app/views/layouts/kitten/components`
 exemple : `app/views/layouts/kitten/components.html.erb`
