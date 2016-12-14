@@ -49,7 +49,7 @@ Pour accéder à la vue via l'url :
 `http://localhost:3000/kitten/components/{type}/{group}/{name}`
 
 ### Ajout de la vue dans le styleguide
- - créer `kitten/app/views/kitten/components/{type}/_{the-name}.html.erb`
+ - créer `kitten/app/views/kitten/components/{type}/_{group}.html.erb`
  exemple : `app/views/kitten/groups/components/organisms/_box.html.erb`
 
 ```html
