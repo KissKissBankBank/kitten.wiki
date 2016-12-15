@@ -66,7 +66,7 @@ exemple : `app/views/layouts/kitten/components.html.erb`
 - créer `assets/stylesheets/kitten/{type}/{group}/_{name}.scss`<br/>
 exemple : `assets/stylesheets/kitten/organisms/box/_link-box.scss`
 
-La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ceux à quoi il fait référence et aussi de générer la documentation de SassDoc …
+La partie en commentaire va permettre à chacun de comprendre comment est construit le composant et générer la documentation de SassDoc …
    - Préciser le groupe auquel appartient le composant. 
    - Les différentes `class modificateurs` s'il en possède.
    - Ajout des styles scss `@include k-LinkBox`.
