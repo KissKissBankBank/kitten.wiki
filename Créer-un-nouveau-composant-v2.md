@@ -2,7 +2,7 @@
 L'exemple fait référence au composant `k-LinkBox`.
 
 ## Identifier le composant 
-Savoir si le composant est un `atom`, une `molecule` ou un `organism`.
+Reconnaître si le composant est un `atom`, une `molecule` ou un `organism`.<br/>
 Ici pour cette exemple c'est un `organism`, car il est composé d'un atom (buttonIcon). 
 
 Comment différencier les différents types de composants ? (ça c'est une très bonne question, qui sert presque à rien, étant donné que nous avons décidé de simplifier le rangement en gardant que les `groups`).
