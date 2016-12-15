@@ -17,8 +17,7 @@ Mais pour votre culture personnelle, il est quand même intéressant de connaît
 
 ### Commencer par la view
 
-- créer `kitten/app/views/kitten/components/{type}/{group}/{name}.html.erb`
-
+- créer `kitten/app/views/kitten/components/{type}/{group}/{name}.html.erb`<br/>
 exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 
 ```html  
@@ -42,13 +41,11 @@ exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 
 Pour voir le composant, taper l'url :  
 
-`http://localhost:3000/kitten/components/{type}/{group}/{name}`
-
+`http://localhost:3000/kitten/components/{type}/{group}/{name}`<br/>
 exemple: `kitten/components/organisms/box/link-box`
 
 ### Ajout de la vue dans le styleguide
- - créer `kitten/app/views/kitten/groups/components/{type}/_{group}.html.erb`
-
+ - créer `kitten/app/views/kitten/groups/components/{type}/_{group}.html.erb`<br/>
  exemple : `app/views/kitten/groups/components/organisms/_box.html.erb`
 
 ```html
@@ -57,7 +54,7 @@ exemple: `kitten/components/organisms/box/link-box`
 
 Créer le groupe et l'appeler dans ce fichier : 
 
-- créer `kitten/app/views/layouts/kitten/components`
+- créer `kitten/app/views/layouts/kitten/components`<br/>
 exemple : `app/views/layouts/kitten/components.html.erb`
  
 ```html
@@ -66,7 +63,7 @@ exemple : `app/views/layouts/kitten/components.html.erb`
 
 ### Stylesheets
 
-- créer assets/stylesheets/kitten/{type}/{group}/_{name}.scss
+- créer `assets/stylesheets/kitten/{type}/{group}/_{name}.scss`<br/>
 exemple : `assets/stylesheets/kitten/organisms/box/_link-box.scss`
 
 La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ceux à quoi il fait référence et aussi de générer la documentation de SassDoc …
@@ -99,11 +96,11 @@ La partie en commentaire va permettre à chacun de comprendre comment est constr
 ### Les maps
 
    - 1er cas : Tout va dans la mixin quand il n'y a pas des variantes de couleurs ou autres entre les différentes plateformes.
-   - créer les variables, aller dans le fichier : 
+   - créer les variables, aller dans le fichier : <br/>
      `kitten/assets/stylesheets/kitten/_default-config.scss`
 
 - 2ème cas : Quand il y a des variantes entre les différentes plateformes, l'appel des couleurs passe directement par `kitten`.
-    - créer les variables dans ce fichier : 
+    - créer les variables dans ce fichier : <br/>
       `spec/dummy/client/stylesheets/kitten/_{type}.scss`
 
    
