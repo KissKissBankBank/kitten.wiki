@@ -40,7 +40,7 @@ exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 <% end %>
 ```
 
-Pour voir le composant en dehors du styleguide, taper l'url :  
+Pour voir le composant, taper l'url :  
 
 `http://localhost:3000/kitten/components/{type}/{group}/{name}`
 
