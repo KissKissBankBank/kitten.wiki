@@ -2,7 +2,7 @@
 L'exemple fait référence au composant `k-LinkBox`.
 
 ## Identifier le composant 
-1ère étape : savoir si le composant est un `atom`, une `molecule` ou un `organism`.
+Savoir si le composant est un `atom`, une `molecule` ou un `organism`.
 Ici pour cette exemple c'est un `organism`, car il est composé d'un atom (buttonIcon). 
 
 Comment différencier les différents types de composants ? (ça c'est une très bonne question, qui sert presque à rien, étant donné que nous avons décidé de simplifier le rangement en gardant que les `groups`).
@@ -17,7 +17,7 @@ Mais pour votre culture personnelle, il est quand même intéressant de connaît
 
 ### Commencer par la view
 
-- créer `kitten/app/views/kitten/components/{type}/{group}/{the-name}.html.erb`
+- créer `kitten/app/views/kitten/components/{type}/{group}/{name}.html.erb`
 
 exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 
@@ -31,12 +31,7 @@ exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
       </div>
 
       <div class="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
-        <span title="Suivant" class="k-LinkBox__button
-                                     k-ButtonIcon
-                                     k-ButtonIcon--hydrogen
-                                     k-ButtonIcon--tiny
-                                     k-ButtonIcon--withoutHover
-                                     k-ButtonIcon--verticalArrow">
+        <span title="Suivant" class="k-LinkBox__button">
           <svg class="k-ButtonIcon__svg"> … </svg>
         </span>
       </div>
@@ -45,18 +40,22 @@ exemple : `app/views/kitten/components/organisms/box/link-box.html.erb`
 <% end %>
 ```
 
-Pour accéder à la vue via l'url : 
+Pour voir le composant en dehors du styleguide, taper l'url :  
 
 `http://localhost:3000/kitten/components/{type}/{group}/{name}`
 
+exemple: `kitten/components/organisms/box/link-box`
+
 ### Ajout de la vue dans le styleguide
- - créer `kitten/app/views/kitten/components/{type}/_{group}.html.erb`
+ - créer `kitten/app/views/kitten/groups/components/{type}/_{group}.html.erb`
 
  exemple : `app/views/kitten/groups/components/organisms/_box.html.erb`
 
 ```html
 <%= render_component 'components/organisms/box/link-box' %>
 ```
+
+Créer le groupe et l'appeler dans ce fichier : 
 
 - créer `kitten/app/views/layouts/kitten/components`
 exemple : `app/views/layouts/kitten/components.html.erb`
@@ -65,33 +64,30 @@ exemple : `app/views/layouts/kitten/components.html.erb`
 <%= render_group 'components/organisms/box' %>
 ```
 
-Pour voir le composant en dehors du styleguide, taper l'url : kitten/components/organisms/box/link-box
-
 ### Stylesheets
 
-- créer `assets/stylesheets/kitten/organisms/box/_link-box.scss`
+- créer assets/stylesheets/kitten/{type}/{group}/_{name}.scss
+exemple : `assets/stylesheets/kitten/organisms/box/_link-box.scss`
 
-La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ceux à quoi il fait référence et va permettre de générer la documentation liée à SassDoc …
+La partie en commentaire va permettre à chacun de comprendre comment est construit le composant, ceux à quoi il fait référence et aussi de générer la documentation de SassDoc …
    - Préciser le groupe auquel appartient le composant. 
-   - Les différents class modificateurs s'il en possède.
+   - Les différentes `class modificateurs` s'il en possède.
    - Ajout des styles scss `@include k-LinkBox`.
    - Exemple html de l'utilisation de ce composant.
-
-Faire un chapitre dans la map
-Partie création des styles 
-   - créer les variables, pour les couleurs se référer au fichier : 
-        `kitten/assets/stylesheets/kitten/_default-config.scss`
 
 ```sass
 @mixin k-LinkBox { … 
 
   // Base
   $color: map-get($k-colors, 'font-1');
-  $background-color: map-get($k-colors, 'background-1');
-  $border-color: map-get($k-colors, 'line-1');
+  $border-size: 1px;
   …
 
-  .k-LinkBox { … }
+  .k-LinkBox {
+    color: $color;
+  }
+ 
+  … 
 }
 ```
    `assets/stylesheets/_kitten.scss`
@@ -102,12 +98,15 @@ Partie création des styles
 
 ### Les maps
 
-- créer `spec/dummy/client/stylesheets/kitten/_{type}.scss`
+   - 1er cas : Tout va dans la mixin quand il n'y a pas des variantes de couleurs ou autres entre les différentes plateformes.
+   - créer les variables, aller dans le fichier : 
+     `kitten/assets/stylesheets/kitten/_default-config.scss`
 
-   - soit elle est écrite directement dans ce fichier quand elle est en option,
-   - soit la map est passée directement dans le _{the-name}.scss 
- 
-    
+- 2ème cas : Quand il y a des variantes entre les différentes plateformes, l'appel des couleurs passe directement par `kitten`.
+    - créer les variables dans ce fichier : 
+      `spec/dummy/client/stylesheets/kitten/_{type}.scss`
+
+   
 ### Les mixins
 
 - créer `stylesheets/kitten/helpers/typography/_scale.scss`
