@@ -9,7 +9,7 @@ Comment différencier les différents types de composants ? (ça c'est une très
 Mais pour votre culture personnelle, il est quand même intéressant de connaître les différences :
 - **un atom** : c'est un composant dans son état le plus simple. (ex: button)
 - **une molecule** : c'est un composant qui vit avec plusieurs `atoms`. (ex: button icon and words)
-- **un organism** : c'est un composant plus complexe qui nécessite plusieurs atoms ou molécules qui peuvent vivre indépendamment les uns des autres.
+- **un organism** : c'est un composant plus complexe qui nécessite plusieurs atoms ou molécules qui peuvent vivre indépendamment des uns des autres.
 
 ![](http://www.space48.com/wp-content/uploads/atomic_design2.png)
 
