@@ -87,8 +87,8 @@ describe('<LinkBox />', () => {
   it('has a text', () => {
     const text = component.find('.k-LinkBox__text')
 
-    expect(title).to.have.length(1)
-    expect(title).to.have.text('Télécharger votre historique complet')
+    expect(text).to.have.length(1)
+    expect(text).to.have.text('Télécharger votre historique complet')
   })
 })
 ```
