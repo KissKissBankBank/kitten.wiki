@@ -7,5 +7,5 @@
   - [[Typography]]
 * React
   - [[Create a new React component]]
-  - [[Components test]]
+  - [[Component testing]]
 
