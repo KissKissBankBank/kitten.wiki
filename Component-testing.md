@@ -2,35 +2,35 @@
 
 To test React components, we use the following stack:
 
-- **Mocha** : JavaScript test framework (https://mochajs.org/)
-- **Chai** : BDD / TDD assertion library (`expect`, `should` and `assert`) (http://chaijs.com/)
-- **Enzyme** : JavaScript Testing utility for React (https://github.com/airbnb/enzyme)
-- **chai-enzyme** : Add assertions for Enzyme (https://github.com/producthunt/chai-enzyme)
-- **SinonJS** : Test spies, stubs and mocks (http://sinonjs.org/)
+- **Mocha**: JavaScript test framework (https://mochajs.org/)
+- **Chai**: Assertion library (`expect`, `should` and `assert`) (http://chaijs.com/)
+- **Enzyme**: Testing utility for React (https://github.com/airbnb/enzyme)
+- **chai-enzyme** : Adds assertions for Enzyme (https://github.com/producthunt/chai-enzyme)
+- **SinonJS**: Test spies, stubs and mocks (http://sinonjs.org/)
 
-## Launch test
+## Launch tests
 
 ```sh
 bin/test
 ```
 
-## Test configuration
+## Configuration
 
-The Mocka configuration is in the file `/assets/javascrits/kitten/config/test-setup.js`.
+The Mocha configuration is in `/assets/javascrits/kitten/config/test-setup.js`.
 
 ## Write tests
 
-We choose to put tests file in the same folder that component file.
+We add the tests file in the same folder than the component. E.g.:
 
 ```js
-// /assets/javascrits/kitten/components/box/link-box.js
+// assets/javascripts/kitten/components/box/link-box.js
 
 import React from 'react'
 
 export default class LinkBox extends React.Component {
   render() {
     return (
-      <a className= { linkBoxClassNames } href={ this.props.href }>
+      <a className={ linkBoxClassNames } href={ this.props.href }>
         <div className="k-LinkBox__container">
           <div className="k-LinkBox__paragraph">
             <p className="k-LinkBox__title">{ this.props.title }</p>
@@ -55,7 +55,7 @@ export default class LinkBox extends React.Component {
 ```
 
 ```js
-// /assets/javascrits/kitten/components/box/link-box.tests.js
+// assets/javascripts/kitten/components/box/link-box.test.js
 
 import React from 'react'
 import { expect } from 'chai'
