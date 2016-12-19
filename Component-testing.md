@@ -11,12 +11,12 @@ To test React components, we use the following stack:
 ## Launch test
 
 ```sh
-npm test
+bin/test
 ```
 
 ## Test configuration
 
-The Mocka configuration is in the file `/assets/javascrits/kitten/config/tests.js`.
+The Mocka configuration is in the file `/assets/javascrits/kitten/config/test-setup.js`.
 
 ## Write tests
 
@@ -27,7 +27,7 @@ We choose to put tests file in the same folder that component file.
 
 import React from 'react'
 
-export class LinkBox extends React.Component {
+export default class LinkBox extends React.Component {
   render() {
     return (
       <a className= { linkBoxClassNames } href={ this.props.href }>
