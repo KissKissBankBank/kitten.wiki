@@ -26,6 +26,7 @@ As `kitten` is a library intended to be used on several platforms and by many pe
 ### React 
 
 - [[Create a new React component]]
+- [[Component testing]]
 
 ### Npm module development
 
