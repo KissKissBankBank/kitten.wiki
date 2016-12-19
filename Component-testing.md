@@ -5,7 +5,7 @@ To test React components, we use the following stack:
 - **Mocha**: JavaScript test framework (https://mochajs.org/)
 - **Chai**: Assertion library (`expect`, `should` and `assert`) (http://chaijs.com/)
 - **Enzyme**: Testing utility for React (https://github.com/airbnb/enzyme)
-- **chai-enzyme** : Adds assertions for Enzyme (https://github.com/producthunt/chai-enzyme)
+- **chai-enzyme**: Adds assertions for Enzyme (https://github.com/producthunt/chai-enzyme)
 - **SinonJS**: Test spies, stubs and mocks (http://sinonjs.org/)
 
 ## Launch tests
