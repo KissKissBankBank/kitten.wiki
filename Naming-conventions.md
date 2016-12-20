@@ -104,9 +104,31 @@ is-widelyOpened
 
 ### Modificators
 
+#### Buttons
+
 On buttons, we use the periodic table of elements to name buttons: `hydrogen`, `helium`, `lithium`, `beryllium`, `boron`… For example `k-Button--hydrogen`.
 
 [![Periodic table of elements](http://sciencenotes.org/wp-content/uploads/2014/11/PeriodicTableBoilingPoint.png)](http://sciencenotes.org/wp-content/uploads/2014/11/PeriodicTableBoilingPoint.png)
+
+#### Size
+
+We use the following naming for component sizing modificators:
+- `huge`
+- `big`
+- `default`
+- `tiny` 
+- `micro` 
+- `nano`
+
+Eg:
+```css
+.k-Button--huge { … }
+.k-Button--big { … }
+.k-Button--default { … }
+.k-Button--tiny { … }
+.k-Button--micro { … }
+.k-Button--nano { … }
+```
 
 ## Sass
 
