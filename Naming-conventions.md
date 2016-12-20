@@ -7,7 +7,7 @@
   * [Utility classes](#utility-classes)
   * [Component's state classes](#components-state-classes)
   * [Order's styles](#orders-styles)
-  * [Modificators](#modificators)
+  * [Modifiers](#modifiers)
 2. [Sass](#sass)
   * [Files](#files)
   * [Variables and map keys](#variables-and-map-keys)
@@ -102,7 +102,7 @@ is-widelyOpened
 }
 ```
 
-### Modificators
+### Modifiers
 
 #### Buttons
 
