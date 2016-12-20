@@ -112,7 +112,7 @@ On buttons, we use the periodic table of elements to name buttons: `hydrogen`, `
 
 #### Size
 
-We use the following naming for component sizing modificators:
+We use the following naming for component sizing modifiers:
 - `huge`
 - `big`
 - `default`
