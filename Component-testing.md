@@ -56,39 +56,56 @@ export default class LinkBox extends React.Component {
 
 ```js
 // assets/javascripts/kitten/components/box/link-box.test.js
-
 import React from 'react'
 import { expect } from 'chai'
 import { shallow, mount } from 'enzyme'
 import LinkBox from '../../components/box/link-box'
 
-const component = shallow(
-  <LinkBox href="http://…/historique.pdf"
-           title="Votre historique"
-           text="Télécharger votre historique complet" />
-)
-
 describe('<LinkBox />', () => {
-  it('is a <a />', () => {
-    expect(component).to.have.tagName('a')
+  describe('by default', () => {
+    const component = shallow(<LinkBox />)
+
+    it('is a <a />', () => {
+      expect(component).to.have.tagName('a')
+    })
+
+    it('has a href', () => {
+      expect(component).to.not.have.attr('href', '#')
+    })
   })
 
-  it('has a href', () => {
-    expect(component).to.not.have.attr('href', 'http://…/historique.pdf')
+  describe('href prop', () => {
+    const component = shallow(
+      <LinkBox href="http://…/example.pdf" />
+    )
+
+    it('adds a href attribute', () => {
+      expect(component).to.not.have.attr('href', 'http://…/example.pdf')
+    })
   })
 
-  it('has a title', () => {
-    const title = component.find('.k-LinkBox__title')
+  describe('title prop', () => {
+    const component = shallow(
+      <LinkBox title="Example title" />
+    )
 
-    expect(title).to.have.length(1)
-    expect(title).to.have.text('Votre historique')
+    it('adds a title element', () => {
+      const title = component.find('.k-LinkBox__title')
+      expect(title).to.have.length(1)
+      expect(title).to.have.text('Example title')
+    })
   })
+  
+  describe('children prop', () => {
+    const component = shallow(
+      <LinkBox>Example content</LinkBox>
+    )
 
-  it('has a text', () => {
-    const text = component.find('.k-LinkBox__text')
-
-    expect(text).to.have.length(1)
-    expect(text).to.have.text('Télécharger votre historique complet')
+    it('adds a content element', () => {
+      const content = component.find('.k-LinkBox__content')
+      expect(content).to.have.length(1)
+      expect(content).to.have.text('Example content')
+    })
   })
 })
 ```
