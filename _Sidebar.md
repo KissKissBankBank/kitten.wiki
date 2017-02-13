@@ -2,6 +2,7 @@
   * [[Webpack configuration]]
 * CSS components
   - [[CSS writing]]
+  - [[JS writing]]
   - [[Naming conventions]]
   - [[Create a new component]]
   - [[Typography]]
