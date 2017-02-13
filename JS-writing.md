@@ -1,1 +1,1 @@
-We follow the [JavaScript Standard Style Guide](http://standardjs.com/).
+This project follows the [JavaScript Standard Style Guide](http://standardjs.com/).
