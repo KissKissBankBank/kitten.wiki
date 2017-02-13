@@ -1,0 +1,1 @@
+We follow the [JavaScript Standard Style Guide](http://standardjs.com/).
