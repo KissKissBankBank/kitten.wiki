@@ -1,4 +1,3 @@
-- type : atoms, molecules, organisms, …
 - group : forms/buttons, simulators, …
 - the-name : loan-simulator, label-with-info, …
 - theName : loanSimulator, labelWithInfo, …
@@ -6,12 +5,12 @@
 
 In kitten:
 
-- create `assets/stylesheets/kitten/{type}/{group}/_{the-name}.scss`
+- create `assets/stylesheets/kitten/{group}/_{the-name}.scss`
 
         @mixin {theName};
 
 
-- create `spec/dummy/app/assets/stylesheets/{type}/{group}/_{the-name}.scss`
+- create `spec/dummy/app/assets/stylesheets/{group}/_{the-name}.scss`
 
         @include k-{theName}((
           color: $dummy-red
@@ -20,13 +19,13 @@ In kitten:
 - edit `spec/dummy/app/assets/stylesheets/application.scss`
 
         …
-        @import "{type}/{group}/{the-name}";
+        @import "{group}/{the-name}";
 
-- create `app/views/kitten/groups/{type}/_{group}.html.erb`
+- create `app/views/kitten/groups/_{group}.html.erb`
 
-        <% render_component '{type}/{groupe}/{component}', title: '…', description: '…' %>
+        <% render_component '{group}/{component}', title: '…', description: '…' %>
 
-- create `app/views/kitten/{type}/{group}/_{the-name}.html.erb`
+- create `app/views/kitten/{group}/_{the-name}.html.erb`
 
         <% example … %>
 
@@ -34,21 +33,20 @@ In kitten:
 
         guide-components:
           …
-          - {type}:
             - {group}:
-              - {the-name}
+            - {the-name}
 
 In the app:
 
-- create `assets/stylesheets/{type}/{group}/_{the-name}.scss`
+- create `assets/stylesheets/{group}/_{the-name}.scss`
     
-        @import "{type}/{group}/{the-name}";
+        @import "{group}/{the-name}";
         @include k-{theName}((color: $kiss-red));
 
 - edit `assets/stylesheets/app/assets/stylesheets/application.scss`
     
         …
-        @import "{type}/{group}/{the-name}";
+        @import "{group}/{the-name}";
 
 
 - edit `app/config/kitten.yml`
@@ -56,6 +54,5 @@ In the app:
       
         …
         guide-components:
-          - {type}:
-            - {group}:
-              - {the-name}
+          - {group}:
+            - {the-name}
