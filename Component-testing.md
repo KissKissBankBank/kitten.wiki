@@ -91,7 +91,7 @@ describe('<LinkBox />', () => {
 
     it('adds a title element', () => {
       const title = component.find('.k-LinkBox__title')
-      expect(title).to.have.length(1)
+      expect(title.hasClass('k-LinkBox__title')).to.equal(true)
       expect(title).to.have.text('Example title')
     })
   })
