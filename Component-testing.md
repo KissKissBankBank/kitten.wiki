@@ -27,7 +27,7 @@ We add the tests file in the same folder than the component. E.g.:
 
 import React from 'react'
 
-export default class LinkBox extends React.Component {
+export class LinkBox extends React.Component {
   render() {
     return (
       <a className={ linkBoxClassNames } href={ this.props.href }>
