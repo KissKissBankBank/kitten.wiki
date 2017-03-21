@@ -74,7 +74,7 @@ describe('<LinkBox />', () => {
     })
   })
 
-  describe('href prop', () => {
+  describe('with href prop', () => {
     const component = shallow(
       <LinkBox href="http://…/example.pdf" />
     )
@@ -84,7 +84,7 @@ describe('<LinkBox />', () => {
     })
   })
 
-  describe('title prop', () => {
+  describe('with title prop', () => {
     const component = shallow(
       <LinkBox title="Example title" />
     )
@@ -96,7 +96,7 @@ describe('<LinkBox />', () => {
     })
   })
   
-  describe('children prop', () => {
+  describe('with children prop', () => {
     const component = shallow(
       <LinkBox>Example content</LinkBox>
     )
