@@ -79,7 +79,7 @@ describe('<LinkBox />', () => {
       <LinkBox href="http://…/example.pdf" />
     )
 
-    it('adds a href attribute', () => {
+    it('has a href attribute', () => {
       expect(component).to.not.have.attr('href', 'http://…/example.pdf')
     })
   })
@@ -89,19 +89,19 @@ describe('<LinkBox />', () => {
       <LinkBox title="Example title" />
     )
 
-    it('adds a title element', () => {
+    it('has a title element', () => {
       const title = component.find('.k-LinkBox__title')
       expect(title.hasClass('k-LinkBox__title')).to.equal(true)
       expect(title).to.have.text('Example title')
     })
   })
   
-  describe('with children prop', () => {
+  describe('with children', () => {
     const component = shallow(
       <LinkBox>Example content</LinkBox>
     )
 
-    it('adds a content element', () => {
+    it('has a content element', () => {
       const content = component.find('.k-LinkBox__content')
       expect(content).to.have.length(1)
       expect(content).to.have.text('Example content')
