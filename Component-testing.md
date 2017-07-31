@@ -25,9 +25,9 @@ We add the tests file in the same folder than the component. E.g.:
 ```js
 // assets/javascripts/kitten/components/box/link-box.js
 
-import React from 'react'
+import React, { Component } from 'react'
 
-export class LinkBox extends React.Component {
+export class LinkBox extends Component {
   render() {
     return (
       <a className={ linkBoxClassNames } href={ this.props.href }>
@@ -56,7 +56,7 @@ export class LinkBox extends React.Component {
 
 ```js
 // assets/javascripts/kitten/components/box/link-box.test.js
-import React from 'react'
+import React, { Component } from 'react'
 import { expect } from 'chai'
 import { shallow, mount } from 'enzyme'
 import LinkBox from '../../components/box/link-box'
