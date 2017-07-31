@@ -8,13 +8,13 @@ You can create a new component in `assets/javascripts/kitten/` folder.
 // [assets/javascripts/kitten/foobar.js]
 
 // Imports (librairies, other components…).
-import React from 'react'
+import React, { Component } from 'react'
 import classNames from 'classnames'
 import objectAssign from 'core-js/library/fn/object/assign'
 import OtherComponent from 'kitten/components/other-component'
 
 // React component class.
-class FooBar extends React.component {
+class FooBar extends Component {
 
   // Constructor.
   constructor(props) {
