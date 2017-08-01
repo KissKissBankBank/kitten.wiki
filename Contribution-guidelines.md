@@ -16,18 +16,23 @@
 
 ## Labels on Pull Request
 
-You can tag your pull request following these rules:
+As the pull request owner, please tags your pull request following these rules:
 
 - `Breaking change`: the PR needs a specific release planned with the repository admin collaborators.
-- `Breaking change` + `Needs review` : the PR needs a specific release planned with the repository admin collaborators and can be reviewed.
-- `Breaking change` + `Needs review` + `Standby` : the PR can be reviewed. It won't be merged until a specific release is planned by the repository admin collaborators.
 - `Needs product review`: the PR needs a review from the KissKissBankBank product team.
 - `Needs review`: the PR needs a technical review.
-- `Stand by`: the PR is in stand-by. The reason should be mentionned in the description or in a comment.
-- `Stand by` + `Needs review`: the PR needs a technical review and cannot be merged.
+- `Standby`: the PR is not being developed anymore. The reason should be mentioned in the description or in a comment.
 - `Work in progress` : the owner of the PR is working on the branch.
 
+You can mix the tags together, for example:
+
+- `Breaking change` + `Needs review` : the PR needs a specific release planned with the repository admin collaborators and can be reviewed.
+- `Breaking change` + `Needs review` + `Standby` : the PR can be reviewed. It won't be merged until a specific release is planned by the repository admin collaborators.
+- `Standby` + `Needs review`: the PR cannot be merged but still needs a technical review.
+
 ## Merging
+
+Merging is done by the branch owner (or by an admin if you don't have the rights).
 
 - Make sure the code has been reviewed by someone.
 - Make sure it has been tested.
