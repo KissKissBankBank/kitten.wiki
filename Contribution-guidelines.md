@@ -16,7 +16,7 @@
 
 ## Labels on Pull Request
 
-As the pull request owner, please tags your pull request following these rules:
+As the pull request owner, please tag your pull request following these rules:
 
 - `Breaking change`: the PR needs a specific release planned with the repository admin collaborators.
 - `Needs product review`: the PR needs a review from the KissKissBankBank product team.
