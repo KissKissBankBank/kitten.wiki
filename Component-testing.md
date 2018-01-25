@@ -81,6 +81,7 @@ Button.defaultProps = {
 
 ```js
 // assets/javascripts/kitten/components/buttons/buttons.test.js
+
 import React, { Component } from 'react'
 import { Button } from 'kitten/components/buttons/button'
 
