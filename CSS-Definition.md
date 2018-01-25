@@ -1,4 +1,7 @@
 # Typography
+## Table of contents
+
+1. [Typography](#components-structure)
 
 We use a [modular scale](http://alistapart.com/article/more-meaningful-typography) to generate a `font-size` and a `line-height` css declarations from a ratio.
 
