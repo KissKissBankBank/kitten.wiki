@@ -5,8 +5,7 @@
   - [[JS writing]]
   - [[Naming conventions]]
   - [[Create a new component]]
-  * CSS definitions
-    - [[Typography]]
+  - [[CSS Definition]]
 * React
   - [[Create a new React component]]
   - [[Component testing]]
