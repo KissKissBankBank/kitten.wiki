@@ -23,88 +23,131 @@ The Mocha configuration is in `/assets/javascrits/kitten/config/test-setup.js`.
 We add the tests file in the same folder than the component. E.g.:
 
 ```js
-// assets/javascripts/kitten/components/box/link-box.js
+// assets/javascripts/kitten/components/buttons/button.js
 
 import React, { Component } from 'react'
+import classNames from 'classnames'
 
-export class LinkBox extends Component {
+export class Button extends Component {
   render() {
-    return (
-      <a className={ linkBoxClassNames } href={ this.props.href }>
-        <div className="k-LinkBox__container">
-          <div className="k-LinkBox__paragraph">
-            <p className="k-LinkBox__title">{ this.props.title }</p>
-            <p className="k-LinkBox__text">{ this.props.text }</p>
-          </div>
+    const {
+      className,
+      tag,
+      modifier,
+      size,
+      icon,
+      iconOnRight,
+      iconWithMinWidth,
+      ...others,
+    } = this.props
 
-          <div className="k-LinkBox__navigation k-LinkBox__navigation--withAnimation">
-            <span title="Suivant" className="k-LinkBox__button …">
-              <svg className="k-ButtonIcon__svg"
-                   xmlns="http://www.w3.org/2000/svg"
-                   viewBox="0 0 10 10">
-                <path d="M7.828,5L6.414,6.413L2.172,2.172l1.414-1.415L7.828,5z"/>
-                <path d="M7.828,5L3.586,9.243L2.172,7.827l4.242-4.241L7.828,5z"/>
-              </svg>
-            </span>
-          </div>
-        </div>
-      </a>
+    let buttonClassNames = classNames(
+      'k-Button',
+      {
+        [`k-Button--${modifier}`]: modifier,
+        [`k-Button--${size}`]: size,
+        'k-Button--icon': icon,
+        'k-Button--iconRight': iconOnRight,
+        'k-Button--iconWithMinWidth': iconWithMinWidth,
+        'k-Button--icon--tiny': size == 'tiny' && icon,
+        'k-Button--iconRight--tiny': size == 'tiny' && iconOnRight,
+      },
+      className,
+    )
+
+    // Adds keyboard accessibility to `<a>`
+    const tabindex = (tag == "a" && !this.props.href) ? 0 : null
+
+    const Tag = tag
+
+    return (
+      <Tag
+        className={ buttonClassNames }
+        tabIndex={ tabindex }
+        { ...others }
+      />
     )
   }
+}
+
+Button.defaultProps = {
+  tag: 'button',
+  modifier: 'hydrogen',
+  icon: false,
+  iconOnRight: false,
+  iconWithMinWidth: false,
 }
 ```
 
 ```js
-// assets/javascripts/kitten/components/box/link-box.test.js
+// assets/javascripts/kitten/components/buttons/buttons.test.js
 import React, { Component } from 'react'
-import { expect } from 'chai'
-import { shallow, mount } from 'enzyme'
-import LinkBox from '../../components/box/link-box'
+import { Button } from 'kitten/components/buttons/button'
 
-describe('<LinkBox />', () => {
+describe('Button with default props', () => {
+  const component = shallow(<Button />)
+
   describe('by default', () => {
-    const component = shallow(<LinkBox />)
-
-    it('is a <a />', () => {
-      expect(component).to.have.tagName('a')
+    it('is a <button>', () => {
+      expect(component.type()).toBe('button')
     })
 
-    it('has a href', () => {
-      expect(component).to.not.have.attr('href', '#')
+    it('has a k-Button class', () => {
+      expect(component.hasClass('k-Button')).toBe(true)
+    })
+
+    it('has the hydrogen modifier class', () => {
+      expect(component.hasClass('k-Button--hydrogen')).toBe(true)
+    })
+
+    it('does not have the iconRight modifier class', () => {
+      expect(component.hasClass('k-Button--iconRight')).toBeFalsy()
+    })
+
+    it('does not have a tabindex attribute', () => {
+      expect(component.props().tabindex).toBeFalsy()
+    })
+  })
+
+  describe('className prop', () => {
+    it('adds the class to the element', () => {
+      const component = shallow(<Button className="meaow" />)
+      expect(component.hasClass('meaow')).toBe(true)
     })
   })
 
-  describe('with href prop', () => {
-    const component = shallow(
-      <LinkBox href="http://…/example.pdf" />
-    )
-
-    it('has a href attribute', () => {
-      expect(component).to.not.have.attr('href', 'http://…/example.pdf')
+  describe('modifier prop', () => {
+    it('adds a class to the component', () => {
+      const component = shallow(<Button modifier="helium" />)
+      expect(component.hasClass('k-Button--helium')).toBe(true)
     })
   })
 
-  describe('with title prop', () => {
-    const component = shallow(
-      <LinkBox title="Example title" />
-    )
-
-    it('has a title element', () => {
-      const title = component.find('.k-LinkBox__title')
-      expect(title.hasClass('k-LinkBox__title')).to.equal(true)
-      expect(title).to.have.text('Example title')
+  describe('iconRight prop', () => {
+    it('adds the iconRight modifier class', () => {
+      const component = shallow(<Button iconOnRight />)
+      expect(component.hasClass('k-Button--iconRight')).toBe(true)
     })
   })
-  
-  describe('with children', () => {
-    const component = shallow(
-      <LinkBox>Example content</LinkBox>
-    )
 
-    it('has a content element', () => {
-      const content = component.find('.k-LinkBox__content')
-      expect(content).to.have.length(1)
-      expect(content).to.have.text('Example content')
+  describe('tag prop', () => {
+    it('changes the tag', () => {
+      const component = shallow(<Button tag="a" />)
+      expect(component.type()).toBe('a')
+    })
+  })
+
+  describe('with tag="a" and no href', () => {
+    it('adds a tabindex', () => {
+      const component = shallow(<Button tag="a" />)
+      expect(component.props().tabIndex).toBe(0)
+    })
+  })
+
+  describe('with tag="a" href="foo"', () => {
+    it('does not add a tabindex', () => {
+      const component = shallow(<Button tag="a" href="foo" />)
+      expect(component.props().tabIndex).toBeFalsy()
     })
   })
 })
