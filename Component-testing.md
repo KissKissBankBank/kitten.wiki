@@ -11,7 +11,7 @@ To test React components, we use the following stack:
 ## Launch tests
 
 ```sh
-bin/test
+bin/test assets/javacripts/kitten/components/[file_name]/[component_name].test.js
 ```
 
 ## Configuration
