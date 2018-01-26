@@ -2,7 +2,7 @@
 ## Table of contents
 
 1. [Typography](#typography)
-2. [Colors] (#colors)
+2. [Colors](#colors)
 
 ## Typography
 
