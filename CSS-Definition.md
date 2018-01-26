@@ -2,6 +2,7 @@
 ## Table of contents
 
 1. [Typography](#typography)
+2. [Colors] (#colors)
 
 ## Typography
 
@@ -17,5 +18,14 @@ $k-typography: k-typography-definition((
   font-weight: 400,
   line-height: 1.5rem,
   scale-multiplier: $major-second
+));
+```
+
+## Colors
+```sass
+$k-colors: k-colors-definition((
+  color: red,
+  border-color: red,
+  background-color: red,
 ));
 ```
