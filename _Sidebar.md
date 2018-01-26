@@ -2,10 +2,10 @@
   * [[Webpack configuration]]
 * CSS components
   - [[CSS writing]]
+  - [[CSS Definition]]
   - [[JS writing]]
   - [[Naming conventions]]
   - [[Create a new component]]
-  - [[CSS Definition]]
 * React
   - [[Create a new React component]]
   - [[Component testing]]
