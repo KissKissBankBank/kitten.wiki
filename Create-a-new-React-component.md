@@ -78,7 +78,7 @@ export default FooBar
 ## Importation in view
 
 ```js
-// [app/views/kitten/components/{group}.html.erb]
+// [app/views/kitten/components/foobar.html.erb]
 
 <%= example `Foobar` do %>
   <%= react_component `Foobar` %>
