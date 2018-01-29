@@ -15,3 +15,9 @@ $k-typography: k-typography-definition((
   scale-multiplier: $major-second
 ));
 ```
+
+```sass
+step: 1 -> font-size: 18px;
+step: 0 -> font-size: 16px;
+step: -1 -> font-size: 14.2px;
+```
