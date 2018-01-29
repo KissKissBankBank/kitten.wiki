@@ -1,10 +1,4 @@
-# CSS Definition
-## Table of contents
-
-1. [Typography](#typography)
-2. [Colors](#colors)
-
-## Typography
+# Typography
 
 We use a [modular scale](http://alistapart.com/article/more-meaningful-typography) to generate a `font-size` and a `line-height` css declarations from a ratio.
 
@@ -18,14 +12,5 @@ $k-typography: k-typography-definition((
   font-weight: 400,
   line-height: 1.5rem,
   scale-multiplier: $major-second
-));
-```
-
-## Colors
-```sass
-$k-colors: k-colors-definition((
-  color: red,
-  border-color: red,
-  background-color: red,
 ));
 ```
