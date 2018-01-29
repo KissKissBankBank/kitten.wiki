@@ -79,9 +79,7 @@ export default FooBar
 
 ```js
 <%= example `Foobar` do %>
-  <%= react_component `Foobar`, props: {
-    title: 'Lorem Ipsum',
-  } %>
+  <%= react_component `Foobar` %>
 <% end %>
 ```
 
