@@ -1,36 +1,41 @@
-- group : forms/buttons, simulators, …
-- the-name : loan-simulator, label-with-info, …
-- theName : loanSimulator, labelWithInfo, …
+- group : pages, components, layouts, karl …
+- the-name : buttons, form, icons, …
+- theName : button, button-icon, tag-button, …
 
 
 In kitten:
 
-- create `assets/stylesheets/kitten/components/{group}/_{the-name}.scss`
+**Stylesheets**
 
-        @mixin {theName};
+- create `assets/stylesheets/kitten/{group}/{the-name}/_{theName}.scss`
 
+        @mixin k-{theName};
 
-n'existe pas ?
-- create `spec/dummy/app/assets/stylesheets/{group}/_{the-name}.scss`
-
-        @include k-{theName}((
-          color: $dummy-red
-        ));
 
 - edit `spec/dummy/app/assets/stylesheets/application.scss`
 
         …
         @import 'app-{the-name}';
 
-N'existe plus ?
-- create `app/views/kitten/groups/_{group}.html.erb`
 
-        <% react_component '{component}', props: {
-          title: '…',
-          description: '…', 
-        %>
+- edit `assets/stylesheets/kitten/_components.scss`
+  
+        @import 'kitten/{group}/{the_name}/{theName};
 
-- create `app/views/kitten/{group}/{the-name}.html.erb`
+**Javascripts**
+
+- create `assets/javascripts/{group}/{the_name}/{theName}.js
+    
+         export class {theName} extends Component { …
+
+Example :
+- create `assets/javascripts/kitten/{group}/{the_name}/{theName}.js
+
+         export const karl{theName} = () => { …
+
+
+**Views**
+- create `app/views/kitten/{group}/{the-name}/{theName}.html.erb`
 
         <% example … do %>
           <% react_component '{component}', props: {
