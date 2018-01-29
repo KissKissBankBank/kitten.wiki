@@ -53,7 +53,7 @@ class FooBar extends Component {
         className={ foobarClassName }
         onClick={ this.handleClick }
       >
-        <h1>{ title }</h1>
+        <h1>{ this.props.title }</h1>
 
         <OtherComponent />
       </div>
@@ -73,6 +73,16 @@ FooBar.defaultProps = {
 
 // Export component.
 export default FooBar
+```
+
+## Importation in view
+
+```js
+<%= example `Foobar` do %>
+  <%= react_component `Foobar`, props: {
+    title: 'Lorem Ipsum',
+  } %>
+<% end %>
 ```
 
 ## Importation in app
