@@ -1,6 +1,6 @@
 ## Round 2 (squad acquisition) :
 * Ajouter un linter js
-* Créer un HOC pour gérer le responsive
+* Créer un HOC (ou render-props) pour gérer le responsive
 * Cleaning du wiki
 
 ## Round 3 (squad acquisition) :
