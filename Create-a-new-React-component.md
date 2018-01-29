@@ -47,10 +47,12 @@ class FooBar extends Component {
     const foobarClassName = classNames('k-FooBar', this.props.className)
 
     return(
-      <div ref="foobar" 
-           id={ this.getFoobarId() }
-           className={ foobarClassName }
-           onClick={ this.handleClick }>
+      <div 
+        ref="foobar" 
+        id={ this.getFoobarId() }
+        className={ foobarClassName }
+        onClick={ this.handleClick }
+      >
         <h1>{ title }</h1>
 
         <OtherComponent />
