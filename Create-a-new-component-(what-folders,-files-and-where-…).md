@@ -5,11 +5,12 @@
 
 In kitten:
 
-- create `assets/stylesheets/kitten/{group}/_{the-name}.scss`
+- create `assets/stylesheets/kitten/components/{group}/_{the-name}.scss`
 
         @mixin {theName};
 
 
+n'existe pas ?
 - create `spec/dummy/app/assets/stylesheets/{group}/_{the-name}.scss`
 
         @include k-{theName}((
@@ -19,15 +20,24 @@ In kitten:
 - edit `spec/dummy/app/assets/stylesheets/application.scss`
 
         …
-        @import "{group}/{the-name}";
+        @import 'app-{the-name}';
 
+N'existe plus ?
 - create `app/views/kitten/groups/_{group}.html.erb`
 
-        <% render_component '{group}/{component}', title: '…', description: '…' %>
+        <% react_component '{component}', props: {
+          title: '…',
+          description: '…', 
+        %>
 
-- create `app/views/kitten/{group}/_{the-name}.html.erb`
+- create `app/views/kitten/{group}/{the-name}.html.erb`
 
-        <% example … %>
+        <% example … do %>
+          <% react_component '{component}', props: {
+            title: '…',
+            description: '…', 
+          %>
+        <% end %>
 
 - edit `app/config/kitten.yml`
 
