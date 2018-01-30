@@ -26,11 +26,11 @@ In kitten:
 
 **Javascripts**
 
-- create `assets/javascripts/{group}/{the_name}/{theName}.js
+- create `assets/javascripts/{group}/{the_name}/{theName}.js`
     
          export class {theName} extends Component { …
 
-- create `assets/javascripts/kitten/{group}/{the_name}/{theName}.js
+- create `assets/javascripts/kitten/{group}/{the_name}/{theName}.js`
      example :
          export const karl{theName} = () => { …
 
