@@ -6,6 +6,13 @@
 
 
 In kitten:
+- edit `lib/kitten/configuration.rb``
+
+        components: [
+          { path: 'components/{the-name}/{component-name},
+            name: 'the-component-name
+          },
+        ],
 
 **Stylesheets**
 
