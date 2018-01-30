@@ -5,7 +5,7 @@
   - [[JS writing]]
   - [[Naming conventions]]
   - [[Create a new component]]
-  - [[Create a new component files]]
+  - [[Create a new React component files]]
   - [[Typography]]
 * React
   - [[Create a new React component]]
