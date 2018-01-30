@@ -4,7 +4,6 @@
   - [[CSS writing]]
   - [[JS writing]]
   - [[Naming conventions]]
-  - [[Create a new component]]
   - [[Typography]]
 * React
   - [[Create a new React component files]]
