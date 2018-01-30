@@ -13,29 +13,25 @@ In kitten:
 
         @mixin k-{theName};
 
-
-- edit `spec/dummy/app/assets/stylesheets/application.scss`
-
-        …
-        @import 'app-{the-name}';
-
-
 - edit `assets/stylesheets/kitten/_components.scss`
   
         @import 'kitten/{group}/{the_name}/{theName};
 
+
 **Javascripts**
 
-- create `assets/javascripts/{group}/{the_name}/{theName}.js`
+- create `assets/javascripts/kitten/components/{the_name}/{theName}.js`
     
          export class {theName} extends Component { …
 
-- create `assets/javascripts/kitten/{group}/{the_name}/{theName}.js`
-     example :
+- create `assets/javascripts/kitten/karl/{the_name}/{theName}.js`
+
+      example
          export const karl{theName} = () => { …
 
 
 **Views**
+
 - create `app/views/kitten/{group}/{the-name}/{theName}.html.erb`
 
         <% example … do %>
@@ -45,12 +41,15 @@ In kitten:
           %>
         <% end %>
 
-- edit `app/config/kitten.yml`
 
-        guide-components:
-          …
-            - {group}:
-            - {the-name}
+- edit `spec/dummy/client/entries/app-kitten.js`
+
+        import { theName } from 'kitten/{group}/{the-name}/{theName}
+
+        ReactOnRails.register({
+          {theName}
+        })
+
 
 In the app:
 
