@@ -30,9 +30,8 @@ In kitten:
     
          export class {theName} extends Component { …
 
-Example :
 - create `assets/javascripts/kitten/{group}/{the_name}/{theName}.js
-
+     example :
          export const karl{theName} = () => { …
 
 
