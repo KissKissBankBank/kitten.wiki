@@ -6,7 +6,7 @@
 
 
 In kitten:
-- edit `lib/kitten/configuration.rb``
+- edit `lib/kitten/configuration.rb`
 
         components: [
           { path: 'components/{the-name}/{component-name},
