@@ -1,5 +1,3 @@
-# Naming conventions
-
 ## Table of contents
 
 1. [CSS](#css)
