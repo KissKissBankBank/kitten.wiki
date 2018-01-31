@@ -15,7 +15,7 @@ Il est possible d'accéder à du contenu web de plusieurs manières. Les plus co
 Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'elle voudra se servir dans le rayon d'un supermarché, elle aura besoin d'une assistance physique. Par contre, elle pourra se servir seule de son ordinateur pour commander en ligne en utilisant un lecteur d'écran, un robot lui lira le site et lui permettra de naviguer seule.  
 L'ordinateur lui ouvrira la possibilité d'échanger, de communiquer et participer à la société.
 
-C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
+C'est pourquoi il est **indispensable de rendre nos applications web accessible** à toutes et tous en respectant les principes d'accessibilité numérique.
 
 Il existe différents handicaps qui peuvent être pallié grâce à l'accessibilité web tels que le `dyslexie`, `daltonisme`, `malvoyance`, `cécité`, `surdité`, `handicap moteur`, … . 
  
@@ -45,7 +45,7 @@ La norme WCAG est décomposée en 3 niveaux croissants de A à AA et AAA étant 
 Plus le niveau est élevé plus les règles sont strictes et pointilleuses, et plus le site sera accessible au plus grand nombre.  
 Pour savoir à quoi correspond les différents niveaux, référez-vous aux liens dans les [ressources](#ressources). 
  
-Chez KissKissBankBank nous avons décidé de respecter le niveau AA qui est considéré comme un niveau suffisant pour un site comme le notre.  
+Chez KissKissBankBank nous avons décidé de respecter le **niveau AA** qui est considéré comme un niveau suffisant pour un site comme le notre.  
 
 
 
