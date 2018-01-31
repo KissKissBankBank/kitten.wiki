@@ -1,6 +1,6 @@
-# Create a new component React
+## Style
 
-You can create a new component in `assets/javascripts/kitten/` folder.
+This project follows the [JavaScript Standard Style Guide](http://standardjs.com/).
 
 ## Structure
 
