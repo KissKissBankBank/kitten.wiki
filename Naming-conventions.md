@@ -1,12 +1,15 @@
 ## Table of contents
 
 1. [CSS](#css)
+
   * [Component classes](#component-classes)
   * [Utility classes](#utility-classes)
   * [Component's state classes](#components-state-classes)
   * [Order's styles](#orders-styles)
   * [Modifiers](#modifiers)
+
 2. [Sass](#sass)
+
   * [Files](#files)
   * [Variables and map keys](#variables-and-map-keys)
   * [Sass functions](#sass-functions)
