@@ -5,9 +5,7 @@
 1. [Qu'est ce que ça veut dire ?](#qu'est-ce-que-ça-veut-dire)
 2. [Comment rendre le site est accessible](#comment-rendre-le-site-accessible)
 3. [Les différents niveau d'A11Y à respecter.](#les-différents-niveau-d'A11Y-à-respecter)
-4. 
-
-6. [Ressources](#ressources)
+4. [Ressources](#ressources)
 
 ## Qu'est ce que ça veut dire ? 
 
