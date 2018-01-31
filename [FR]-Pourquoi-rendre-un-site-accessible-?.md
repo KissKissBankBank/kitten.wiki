@@ -3,9 +3,7 @@
 ## Table of contents
 
 1. [Qu'est ce que ça veut dire ?] (#qu'est-ce-que-ça-veut-dire)
-les différents handicaps
-
-2. []
+2. [Les différents niveau d'A11Y à respecter.](#les-différents-niveau-d'A11Y-à-respecter)
 3. []
 
 ## Qu'est ce que ça veut dire ? 
@@ -16,3 +14,12 @@ Il est possible d'accéder à du contenu web de plusieurs manières. Les plus co
 Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'elle voudra se servir dans le rayon d'un supermarché, elle va avoir besoin d'une assistance physique. Par contre, elle va pouvoir se servir seule de son ordinateur pour commander en ligne en utilisant un lecteur d'écran, un robot lui lira le site et lui permettra de naviguer seule. L'ordinateur va lui ouvrir la possibilité d'échanger, de communiquer et participer à la société.
 
 C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
+
+## Les différents niveaux d'A11Y à respecter.
+
+WCAG : Web Content Accessibility Guidelines.
+Cette norme est décomposée en 3 niveaux croissants de A à AA et AAA étant la plus difficile à atteindre.
+Plus le niveau est élevé plus les règles sont strictes et pointilleuses, et plus le site sera accessible au plus grand nombre.
+La norme A : 
+Chez KissKissBankBank nous allons respecter le niveau AA qui est considéré comme un niveau suffisant pour un site comme le notre. 
+ 
