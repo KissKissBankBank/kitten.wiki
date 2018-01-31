@@ -17,6 +17,9 @@ L'ordinateur lui ouvrira la possibilité d'échanger, de communiquer et particip
 
 C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
 
+Il existe différents handicaps qui peuvent être pallié grâce à l'accessibilité web tels que le `daltonisme`, `malvoyance`, `cécité`, `surdité` et `handicap moteur`.
+Tester : https://atalan.fr/agissons/fr/index.html
+
 ## Comment rendre le site accessible ?
 
 Il existe des outils pour évaluer l'accessibilité d'un site, ils permettent de mesurer le niveau d'accessibilité définit par le norme WCAG (expliqué dans chapitre suivant).  
@@ -29,7 +32,7 @@ Ces outils servent à mesurer ce qui est difficilement mesurable par un UX desig
 Ces outils d'assistances viennent en complément d'un certain respect des règles de bases. 
  1. Respect des standards du web (W3C)
  2. Utilisation des balises et structures HTML5
- 3. Sous titrages des vidéos et ajout d'un player 
+ 3. Sous titrages des vidéos et ajout d'un player utilisable au clavier 
  4. Utilisation du focus pour les liens, boutons, label, …
 
 ## Les différents niveaux d'A11Y à respecter.
