@@ -1,5 +1,3 @@
-# Webpack configuration
-
 - [Introduction](#introduction)
 - [Configuration](#configuration)
   - [Sass setup](#sass-setup)
