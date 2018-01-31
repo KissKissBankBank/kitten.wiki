@@ -12,13 +12,15 @@
 Rendre un site accessible, c'est permettre à toutes et tous d'utiliser les outils informatiques, quelle que soit la manière d'y accéder.  
 Il est possible d'accéder à du contenu web de plusieurs manières. Les plus connues sont le clavier et la souris, mais il existe aussi des technologies d'assistance qui pallient une déficience, comme les lecteurs d'écran, les loupes ou encore les claviers adaptés.  
 
-Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'elle voudra se servir dans le rayon d'un supermarché, elle va avoir besoin d'une assistance physique. Par contre, elle va pouvoir se servir seule de son ordinateur pour commander en ligne en utilisant un lecteur d'écran, un robot lui lira le site et lui permettra de naviguer seule. L'ordinateur va lui ouvrir la possibilité d'échanger, de communiquer et participer à la société.
+Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'elle voudra se servir dans le rayon d'un supermarché, elle aura besoin d'une assistance physique. Par contre, elle pourra se servir seule de son ordinateur pour commander en ligne en utilisant un lecteur d'écran, un robot lui lira le site et lui permettra de naviguer seule. L'ordinateur lui ouvrira la possibilité d'échanger, de communiquer et participer à la société.
 
 C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
 
 ## Comment rendre le site accessible ?
 
-Il existe des outils pour évaluer l'accessibilité d'un site, ils permettent de mesurer le niveau d'accessibilité définit par le norme WCAG (expliqué dans chapitre suivant).Ces outils servent à mesurer ce qui est difficilement mesurable.
+Il existe des outils pour évaluer l'accessibilité d'un site, ils permettent de mesurer le niveau d'accessibilité définit par le norme WCAG (expliqué dans chapitre suivant).  
+Ces outils servent à mesurer ce qui est difficilement mesurable par un UX designer ou développeur.
+
  1. Check les contrastes entre les couleurs de texte et couleurs de fond
  2. Check les tailles de fonts
  3. Check la gestion des états `aria`
@@ -43,6 +45,11 @@ Chez KissKissBankBank nous avons décidé de respecter le niveau AA qui est cons
 
 
 ## Ressources : 
+Bonnes pratiques : 
 https://newflux.fr/2016/11/05/les-bonnes-pratiques-pour-concevoir-pour-laccessibilite/
+
+Normes WCAG : 
 https://disic.github.io/rgaa_referentiel/criteres.html#elements
+
+Balises HTML5 : 
 http://www.html5accessibility.com/
