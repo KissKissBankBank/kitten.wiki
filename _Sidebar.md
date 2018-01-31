@@ -10,6 +10,6 @@
   - [[Create a new React component]]
   - [[Component testing]]
 * A11Y
-  - [[Why]]
+  - [[[FR] Pourquoi rendre un site accessible ?]]
 * [[Contribution guidelines]]
 * [[Roadmap]]
