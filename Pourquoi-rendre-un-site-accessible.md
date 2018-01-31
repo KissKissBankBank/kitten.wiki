@@ -18,6 +18,9 @@ Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'el
 
 C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
 
+## Comment savoir si le site est accessible ?
+
+
 ## Les différents niveaux d'A11Y à respecter.
 
 A11Y : Accessibility A(11 lettres)Y.  
