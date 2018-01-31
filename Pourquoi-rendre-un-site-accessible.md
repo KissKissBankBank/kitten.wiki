@@ -3,8 +3,8 @@
 ## Table of contents
 
 1. [Qu'est ce que ça veut dire ?](#quest-ce-que-ça-veut-dire-)
-2. [Comment rendre le site est accessible](#comment-rendre-le-site-accessible)
-3. [Les differents niveau d'A11Y à respecter](#les-differents-niveau-da11Y-a-respecter)
+2. [Comment rendre le site accessible](#comment-rendre-le-site-accessible-)
+3. [Les differents niveaux d'A11Y à respecter](#les-différents-niveaux-da11y-à-respecter)
 4. [Ressources](#ressources)
 
 ## Qu'est ce que ça veut dire ? 
@@ -37,7 +37,7 @@ Ces outils d'assistances viennent en complément d'un certain respect des règle
  3. Sous titrages des vidéos et ajout d'un player utilisable au clavier 
  4. Utilisation du focus pour les liens, boutons, label, …
 
-## Les différents niveaux d'A11Y à respecter.
+## Les différents niveaux d'A11Y à respecter
 
 A11Y : Accessibility A(11 lettres)Y.  
 WCAG : Web Content Accessibility Guidelines.
@@ -50,21 +50,22 @@ Chez KissKissBankBank nous avons décidé de respecter le **niveau AA** qui est 
 
 
 
-## Ressources : 
+## Ressources
+
 Bonnes pratiques :  
-https://newflux.fr/2016/11/05/les-bonnes-pratiques-pour-concevoir-pour-laccessibilite/
+- https://newflux.fr/2016/11/05/les-bonnes-pratiques-pour-concevoir-pour-laccessibilite/
 
 Normes WCAG :  
-https://disic.github.io/rgaa_referentiel/criteres.html#elements
+- https://disic.github.io/rgaa_referentiel/criteres.html#elements
 
 Balises HTML5 :  
-http://www.html5accessibility.com/
+- http://www.html5accessibility.com/
 
 Pour mieux comprendre :  
-https://atalan.fr/agissons/fr/index.html  
-https://access42.net/
+- https://atalan.fr/agissons/fr/index.html
+- https://access42.net/
 
 Sites référents sur l'A11Y :   
-https://www.oui.sncf/  
-http://infos-parents-accessibles.education.gouv.fr/  
-https://www.info-retraite.fr/portail-info/home.html
+- https://www.oui.sncf/
+- http://infos-parents-accessibles.education.gouv.fr/
+- https://www.info-retraite.fr/portail-info/home.html
