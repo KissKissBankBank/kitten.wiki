@@ -6,7 +6,7 @@ Kitten is a front-end components library based on Sass and React. It is meant to
 
 ## Installation 
 
-`kitten` is both a gem and a npm module:
+Kitten is both a gem and a npm module:
 - The npm module exposes the `scss` and `js` assets. It can be used on its own.
 - The gem provides a styleguide when it is included in a Rails application.
 
@@ -15,7 +15,7 @@ Here are some documentation sheets on installation for your app:
 
 ## Contribution guidelines
 
-As `kitten` is a library intended to be used on several platforms and by many people, we want it to be as scalable as possible. With this purpose in mind, we listed some best practices and conventions to follow when writing CSS, Sass and JavaScript for this project.
+As Kitten is a library intended to be used on several platforms and by many people, we want it to be as scalable as possible. With this purpose in mind, we listed some best practices and conventions to follow when writing CSS, Sass and JavaScript for this project.
 
 ### CSS components
 
