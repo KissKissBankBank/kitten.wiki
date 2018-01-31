@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-1. [Qu'est ce que ça veut dire ?] (#qu'est-ce-que-ça-veut-dire)
+1. [Qu'est ce que ça veut dire ?](#qu'est-ce-que-ça-veut-dire)
 2. [Les différents niveau d'A11Y à respecter.](#les-différents-niveau-d'A11Y-à-respecter)
 3. []
 
