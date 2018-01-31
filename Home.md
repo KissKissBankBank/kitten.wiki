@@ -21,20 +21,12 @@ As `kitten` is a library intended to be used on several platforms and by many pe
 
 - [[CSS writing]]
 - [[Naming conventions]]
-- [[Create a new React component]]
 
 ### React 
 
 - [[Create a new React component]]
 - [[Component testing]]
 
-### Npm module development
-
-- [[Installation]]
-- [[Updating package.json]]
-
-### Gem
-- [[Dummy style guide]]
-
 ## Styleguide
+
 Our library provides a styleguide page if you include `kitten` with the gem in a Rails application.
