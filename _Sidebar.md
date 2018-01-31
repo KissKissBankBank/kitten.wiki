@@ -8,6 +8,4 @@
   - [[Create files for new components]]
   - [[Create a new React component]]
   - [[Component testing]]
-* A11Y
-  - [[Pourquoi rendre un site accessible]]
 * [[Contribution guidelines]]
