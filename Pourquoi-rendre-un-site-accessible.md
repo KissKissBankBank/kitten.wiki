@@ -17,7 +17,7 @@ L'ordinateur lui ouvrira la possibilité d'échanger, de communiquer et particip
 
 C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
 
-Il existe différents handicaps qui peuvent être pallié grâce à l'accessibilité web tels que le `daltonisme`, `malvoyance`, `cécité`, `surdité` et `handicap moteur`. 
+Il existe différents handicaps qui peuvent être pallié grâce à l'accessibilité web tels que le `dyslexie`, `daltonisme`, `malvoyance`, `cécité`, `surdité` et `handicap moteur`. 
  
 Tester : https://atalan.fr/agissons/fr/index.html
 
@@ -65,3 +65,4 @@ https://atalan.fr/agissons/fr/index.html
 Sites référents sur l'A11Y :   
 https://www.oui.sncf/
 http://infos-parents-accessibles.education.gouv.fr/
+https://www.info-retraite.fr/portail-info/home.html
