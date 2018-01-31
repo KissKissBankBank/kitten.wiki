@@ -6,7 +6,7 @@
   - [[Naming conventions]]
   - [[Typography]]
 * React
-  - [[Create a new React component files]]
+  - [[Create files for new components]]
   - [[Create a new React component]]
   - [[Component testing]]
 * [[Contribution guidelines]]
