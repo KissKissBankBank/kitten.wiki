@@ -12,7 +12,7 @@
 Rendre un site accessible, c'est permettre à toutes et tous d'utiliser les outils informatiques, quelle que soit la manière d'y accéder.  
 Il est possible d'accéder à du contenu web de plusieurs manières. Les plus connues sont le clavier et la souris, mais il existe aussi des technologies d'assistance qui pallient une déficience, comme les lecteurs d'écran, les loupes ou encore les claviers adaptés.  
 
-Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'elle voudra se servir dans le rayon d'un supermarché, elle aura besoin d'une assistance physique. Par contre, elle pourra se servir seule de son ordinateur pour commander en ligne en utilisant un lecteur d'écran, un robot lui lira le site et lui permettra de naviguer seule. L'ordinateur lui ouvrira la possibilité d'échanger, de communiquer et participer à la société.
+Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'elle voudra se servir dans le rayon d'un supermarché, elle aura besoin d'une assistance physique. Par contre, elle pourra se servir seule de son ordinateur pour commander en ligne en utilisant un lecteur d'écran, un robot lui lira le site et lui permettra de naviguer seule.  L'ordinateur lui ouvrira la possibilité d'échanger, de communiquer et participer à la société.
 
 C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
 
