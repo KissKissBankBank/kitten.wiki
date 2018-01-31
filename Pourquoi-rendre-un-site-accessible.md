@@ -4,7 +4,7 @@
 
 1. [Qu'est ce que ça veut dire ?](#qu'est-ce-que-ça-veut-dire)
 2. [Comment rendre le site est accessible](#comment-rendre-le-site-accessible)
-3. [Les differents niveau d'A11Y à respecter.](#les-differents-niveau-dA11Y-a-respecter)
+3. [Les differents niveau d'A11Y à respecter](#les-differents-niveau-da11Y-a-respecter)
 4. [Ressources](#ressources)
 
 ## Qu'est ce que ça veut dire ? 
@@ -18,7 +18,7 @@ L'ordinateur lui ouvrira la possibilité d'échanger, de communiquer et particip
 
 C'est pourquoi il est **indispensable de rendre nos applications web accessible** à toutes et tous en respectant les principes d'accessibilité numérique.
 
-Il existe différents handicaps qui peuvent être pallié grâce à l'accessibilité web tels que le `dyslexie`, `daltonisme`, `malvoyance`, `cécité`, `surdité`, `handicap moteur`, … . 
+Il existe différents handicaps qui peuvent être pallié grâce à l'accessibilité web tels que le `dyslexie`, `daltonisme`, `malvoyance`, `cécité`, `surdité`, `handicap moteur`, … 
  
 Tester : https://atalan.fr/agissons/fr/index.html
 
