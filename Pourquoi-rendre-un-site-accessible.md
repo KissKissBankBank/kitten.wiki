@@ -10,8 +10,8 @@
 
 ## Qu'est ce que ça veut dire ? 
 
-Rendre un site accessible, c'est permettre à toutes et tous d'utiliser les outils informatiques, quelle que soit la manière d'y accéder.
-Il est possible d'accéder à du contenu web de plusieurs manières. Les plus connues sont le clavier et la souris, mais il existe aussi des technologies d'assistance qui pallient une déficience, comme les lecteurs d'écran, les loupes ou encore les claviers adaptés.
+Rendre un site accessible, c'est permettre à toutes et tous d'utiliser les outils informatiques, quelle que soit la manière d'y accéder.  
+Il est possible d'accéder à du contenu web de plusieurs manières. Les plus connues sont le clavier et la souris, mais il existe aussi des technologies d'assistance qui pallient une déficience, comme les lecteurs d'écran, les loupes ou encore les claviers adaptés.  
 
 Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'elle voudra se servir dans le rayon d'un supermarché, elle va avoir besoin d'une assistance physique. Par contre, elle va pouvoir se servir seule de son ordinateur pour commander en ligne en utilisant un lecteur d'écran, un robot lui lira le site et lui permettra de naviguer seule. L'ordinateur va lui ouvrir la possibilité d'échanger, de communiquer et participer à la société.
 
@@ -20,11 +20,11 @@ C'est pourquoi il est indispensable de rendre nos applications web accessible à
 ## Les différents niveaux d'A11Y à respecter.
 
 A11Y : Accessibility A(11 lettres)Y.  
-WCAG : Web Content Accessibility Guidelines.  
+WCAG : Web Content Accessibility Guidelines.    
 La norme WCAG est décomposée en 3 niveaux croissants de A à AA et AAA étant la plus difficile à atteindre.
-Plus le niveau est élevé plus les règles sont strictes et pointilleuses, et plus le site sera accessible au plus grand nombre.
-La norme A : 
-Chez KissKissBankBank nous allons respecter le niveau AA qui est considéré comme un niveau suffisant pour un site comme le notre. 
+Plus le niveau est élevé plus les règles sont strictes et pointilleuses, et plus le site sera accessible au plus grand nombre.  
+Pour savoir à quoi correspond les différents niveaux, référez-vous aux liens dans les [ressources](#ressources).  
+Chez KissKissBankBank nous allons respecter le niveau AA qui est considéré comme un niveau suffisant pour un site comme le notre.  
 
 
 
