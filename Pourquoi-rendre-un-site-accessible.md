@@ -3,8 +3,9 @@
 ## Table of contents
 
 1. [Qu'est ce que ça veut dire ?](#qu'est-ce-que-ça-veut-dire)
-2. [Les différents niveau d'A11Y à respecter.](#les-différents-niveau-d'A11Y-à-respecter)
-3. []
+2. [Comment savoir si le site est accessible](#comment-savoir-si-le-site-est-accessible)
+3. [Les différents niveau d'A11Y à respecter.](#les-différents-niveau-d'A11Y-à-respecter)
+4. 
 
 6. [Ressources](#ressources)
 
@@ -20,10 +21,12 @@ C'est pourquoi il est indispensable de rendre nos applications web accessible à
 ## Les différents niveaux d'A11Y à respecter.
 
 A11Y : Accessibility A(11 lettres)Y.  
-WCAG : Web Content Accessibility Guidelines.    
+WCAG : Web Content Accessibility Guidelines.
+    
 La norme WCAG est décomposée en 3 niveaux croissants de A à AA et AAA étant la plus difficile à atteindre.
 Plus le niveau est élevé plus les règles sont strictes et pointilleuses, et plus le site sera accessible au plus grand nombre.  
-Pour savoir à quoi correspond les différents niveaux, référez-vous aux liens dans les [ressources](#ressources).  
+Pour savoir à quoi correspond les différents niveaux, référez-vous aux liens dans les [ressources](#ressources). 
+ 
 Chez KissKissBankBank nous allons respecter le niveau AA qui est considéré comme un niveau suffisant pour un site comme le notre.  
 
 
