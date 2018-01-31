@@ -40,7 +40,7 @@ La norme WCAG est décomposée en 3 niveaux croissants de A à AA et AAA étant 
 Plus le niveau est élevé plus les règles sont strictes et pointilleuses, et plus le site sera accessible au plus grand nombre.  
 Pour savoir à quoi correspond les différents niveaux, référez-vous aux liens dans les [ressources](#ressources). 
  
-Chez KissKissBankBank nous allons respecter le niveau AA qui est considéré comme un niveau suffisant pour un site comme le notre.  
+Chez KissKissBankBank nous avons décidé de respecter le niveau AA qui est considéré comme un niveau suffisant pour un site comme le notre.  
 
 
 
