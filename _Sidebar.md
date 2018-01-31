@@ -1,8 +1,7 @@
 * Installation
-  * [[Webpack configuration]]
+  - [[Webpack configuration]]
 * CSS components
   - [[CSS writing]]
-  - [[JS writing]]
   - [[Naming conventions]]
   - [[Typography]]
 * React
