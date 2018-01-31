@@ -75,6 +75,18 @@ FooBar.defaultProps = {
 export default FooBar
 ```
 
+## Importation in Kitten
+
+```js
+// [lib/kitten/configuration.rb]
+
+components: [
+  { path: 'components/{the-name}/{component-name},
+    name: 'the-component-name
+  },
+],
+```
+
 ## Importation in view
 
 ```js
