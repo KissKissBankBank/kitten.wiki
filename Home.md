@@ -29,4 +29,4 @@ As Kitten is a library intended to be used on several platforms and by many peop
 
 ## Styleguide
 
-Our library provides a styleguide page if you include `kitten` with the gem in a Rails application.
+Our library provides a styleguide page if you include Kitten with the gem in a Rails application.
