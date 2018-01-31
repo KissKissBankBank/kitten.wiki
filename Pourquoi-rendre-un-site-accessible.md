@@ -3,7 +3,7 @@
 ## Table of contents
 
 1. [Qu'est ce que ça veut dire ?](#qu'est-ce-que-ça-veut-dire)
-2. [Comment savoir si le site est accessible](#comment-savoir-si-le-site-est-accessible)
+2. [Comment rendre le site est accessible](#comment-rendre-le-site-accessible)
 3. [Les différents niveau d'A11Y à respecter.](#les-différents-niveau-d'A11Y-à-respecter)
 4. 
 
@@ -18,8 +18,18 @@ Par exemple, une personne aveugle se retrouve en situation de handicap lorsqu'el
 
 C'est pourquoi il est indispensable de rendre nos applications web accessible à toutes et tous en respectant les principes d'accessibilité numérique.
 
-## Comment savoir si le site est accessible ?
+## Comment rendre le site accessible ?
 
+Il existe des outils pour évaluer l'accessibilité d'un site, ils permettent de mesurer le niveau d'accessibilité définit par le norme WCAG (expliqué dans chapitre suivant).Ces outils servent à mesurer ce qui est difficilement mesurable.
+ 1. Check les contrastes entre les couleurs de texte et couleurs de fond
+ 2. Check les tailles de fonts
+ 3. Check la gestion des états `aria`
+
+Ces outils d'assistances viennent en complément d'un certains respect des règles de bases. 
+ 1. Respect des standards du web (W3C)
+ 2. Utilisation des balises et structures HTML5
+ 3. Sous titrages des vidéos et ajout d'un player 
+ 4. Utilisation du focus pour les liens, boutons, label, …
 
 ## Les différents niveaux d'A11Y à respecter.
 
@@ -37,3 +47,4 @@ Chez KissKissBankBank nous allons respecter le niveau AA qui est considéré com
 ## Ressources : 
 https://newflux.fr/2016/11/05/les-bonnes-pratiques-pour-concevoir-pour-laccessibilite/
 https://disic.github.io/rgaa_referentiel/criteres.html#elements
+http://www.html5accessibility.com/
