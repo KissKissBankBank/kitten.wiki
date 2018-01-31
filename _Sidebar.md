@@ -12,4 +12,3 @@
 * A11Y
   - [[Pourquoi rendre un site accessible]]
 * [[Contribution guidelines]]
-* [[Roadmap]]
