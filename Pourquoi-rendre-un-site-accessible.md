@@ -54,3 +54,8 @@ https://disic.github.io/rgaa_referentiel/criteres.html#elements
 
 Balises HTML5 :  
 http://www.html5accessibility.com/
+
+Pour mieux comprendre :  
+https://atalan.fr/agissons/fr/index.html
+
+Sites référents sur l'A11Y :   
