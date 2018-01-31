@@ -1,5 +1,7 @@
 # CSS writing
 
+Prefer using styled components with Radium, rather than CSS. However, Kitten comes with SASS components as well.
+
 ## Table of contents
 
 1. [Component structure](#components-structure)
