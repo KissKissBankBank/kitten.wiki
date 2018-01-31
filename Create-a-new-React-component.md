@@ -81,8 +81,8 @@ export default FooBar
 // [lib/kitten/configuration.rb]
 
 components: [
-  { path: 'components/{the-name}/{component-name}',
-    name: 'the-component-name'
+  { path: 'components/foobar',
+    name: 'foobar'
   },
 ],
 ```
