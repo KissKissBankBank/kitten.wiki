@@ -45,11 +45,11 @@ Chez KissKissBankBank nous avons décidé de respecter le niveau AA qui est cons
 
 
 ## Ressources : 
-Bonnes pratiques : 
+Bonnes pratiques :  
 https://newflux.fr/2016/11/05/les-bonnes-pratiques-pour-concevoir-pour-laccessibilite/
 
-Normes WCAG : 
+Normes WCAG :  
 https://disic.github.io/rgaa_referentiel/criteres.html#elements
 
-Balises HTML5 : 
+Balises HTML5 :  
 http://www.html5accessibility.com/
