@@ -1,4 +1,4 @@
-# Pourquoi rendre un site accessible ?
+# Pourquoi rendre un site accessible
 
 ## Table of contents
 
