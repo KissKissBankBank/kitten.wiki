@@ -25,7 +25,7 @@ Il existe des outils pour évaluer l'accessibilité d'un site, ils permettent de
  2. Check les tailles de fonts
  3. Check la gestion des états `aria`
 
-Ces outils d'assistances viennent en complément d'un certains respect des règles de bases. 
+Ces outils d'assistances viennent en complément d'un certain respect des règles de bases. 
  1. Respect des standards du web (W3C)
  2. Utilisation des balises et structures HTML5
  3. Sous titrages des vidéos et ajout d'un player 
