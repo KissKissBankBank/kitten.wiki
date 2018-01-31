@@ -63,6 +63,6 @@ Pour mieux comprendre :
 https://atalan.fr/agissons/fr/index.html
 
 Sites référents sur l'A11Y :   
-https://www.oui.sncf/
-http://infos-parents-accessibles.education.gouv.fr/
+https://www.oui.sncf/  
+http://infos-parents-accessibles.education.gouv.fr/  
 https://www.info-retraite.fr/portail-info/home.html
