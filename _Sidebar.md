@@ -8,5 +8,5 @@
   - [[Create a new React component]]
   - [[Component testing]]
 * StoryBook
-  - [[Create a new component with storybook]]
+  - [[Show component with storybook]]
 * [[Contribution guidelines]]
