@@ -7,6 +7,4 @@
 * React
   - [[Create a new React component]]
   - [[Component testing]]
-* StoryBook
-  - [[Show component with storybook]]
 * [[Contribution guidelines]]
