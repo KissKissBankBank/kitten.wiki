@@ -1,4 +1,4 @@
-**Prefer using styled components with Radium**, rather than CSS. However, Kitten comes with SASS components as well.
+Style your React components with Styled Components, rather than CSS. Style your utilities with SCSS.
 
 ## Table of contents
 
