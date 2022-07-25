@@ -5,6 +5,6 @@
   - [[Naming conventions]]
   - [[Typography]]
 * React
-  - [[Create a new React component obsolete]]
+  - [[Create a new React component (obsolete)]]
   - [[Component testing]]
 * [[Contribution guidelines]]
